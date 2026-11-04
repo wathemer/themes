@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "app": "WaThemer",
+  "appVersion": "2.0.1-stable",
+  "name": "BloodCityV1",
+  "createdAt": 1793768583164,
+  "colors": {},
+  "wallpaper": {
+    "image": true,
+    "enabled": true,
+    "dim": 20,
+    "blur": 0
+  },
+  "bubbles": {
+    "incoming": "materialized",
+    "outgoing": "materialized"
+  },
+  "ticks": {
+    "style": "tick_31"
+  },
+  "flags": {
+    "ios_icon_pack": false,
+    "chatlist_divider": false,
+    "effect_snow": false,
+    "system_bars_enabled": true,
+    "system_bar_auto_icons": true,
+    "font_map_monospace": true
+  },
+  "font": {
+    "kind": "stock",
+    "id": "",
+    "name": "",
+    "file": false
+  },
+  "glass": {
+    "enabled": true,
+    "blur": 5,
+    "tint": 8,
+    "displace": 20,
+    "bevel": 25,
+    "radius": 25,
+    "gamma": 100,
+    "rim": 13,
+    "rimWidth": 2,
+    "rimAngle": 85,
+    "bubbleMerge": true,
+    "saturation": 105,
+    "huedTint": true,
+    "linearCopy": true,
+    "edgeShadow": 20,
+    "glow": 30,
+    "edgeClarity": 25,
+    "liveClarity": true,
+    "navDroplet": true,
+    "assemble": true,
+    "oneBlur": true,
+    "smallOptics": true,
+    "popupMorph": true,
+    "rowOptics": true,
+    "shapedBubbles": true,
+    "stillSkipsScroll": true,
+    "mediaViewer": true,
+    "brightCap": 0,
+    "immersiveNav": true,
+    "iosStyle": false
+  }
+}
