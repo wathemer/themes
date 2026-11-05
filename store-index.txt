@@ -1,10 +1,10 @@
-WATHEMER-STORE 1 a48cf502 MEUCIAzIyXKv8bgWEz9iF2Z/VmcCSKAmfxuS3THb4Q+2ay6uAiEA+D6AmTDbSDcuBjTSQ1yIHHxJfSIKnGG13v+cWt8juA4=
+WATHEMER-STORE 1 a48cf502 MEYCIQDseL4FFl0g+ucZsj/bJJh7OBVgzbLXlksYdR/x0m9t2gIhAKZExd2cD+qlgqzuPIfnaQa92RoFs1f1Um1AA7MfLF5B
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 2,
- "generated": "2026-11-02T01:41:59Z",
- "expires": "2027-05-01",
+ "serial": 3,
+ "generated": "2026-11-05T13:12:44Z",
+ "expires": "2027-05-04",
  "revokeKeys": [],
  "categories": [
   {
@@ -16,5 +16,56 @@ WATHEMER-STORE 1 a48cf502 MEUCIAzIyXKv8bgWEz9iF2Z/VmcCSKAmfxuS3THb4Q+2ay6uAiEA+D
    "name": "Liquid Glass"
   }
  ],
- "themes": []
+ "themes": [
+  {
+   "id": "blood-city-v1",
+   "version": 1,
+   "name": "BloodCityV1",
+   "author": "WaThemer",
+   "description": "Red accented theme with custom ticks and bubbles.",
+   "category": "glass",
+   "added": "2026-11-05",
+   "updated": "2026-11-05",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/blood-city-v1-v1/blood-city-v1-v1.wathemer",
+    "size": 183201,
+    "sha256": "52fa1d3081a11829625dbe0efb596c98c26bb4a089f0ec68943efc304683ab3d"
+   },
+   "thumb": {
+    "path": "themes/blood-city-v1/1/thumb.webp",
+    "sha256": "9ffd6f98dfdc64e1c69aca8134591fcab0d57a37ec59a3bda8eb8cae995cdf5d"
+   },
+   "shots": [
+    {
+     "path": "themes/blood-city-v1/1/shot-1.webp",
+     "sha256": "1f510cbf04aa46714b7cb90adc0aed13c10bd458961fc55a6ec8d65c66d7d915"
+    },
+    {
+     "path": "themes/blood-city-v1/1/shot-2.webp",
+     "sha256": "bf2db7dc1436ff225d01257ea262d4cff8ca1b19c2385028c13dfd02b50dc9c4"
+    },
+    {
+     "path": "themes/blood-city-v1/1/shot-3.webp",
+     "sha256": "aac1851c8fb0eff5443bea48fe12455ca9e9e4a472366db9f25b93c42036d912"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/blood-city-v1/1/theme.json",
+     "sha256": "43b39346da26aed6624c7a38fa701ae3145520c5b01d60a8eee8f960d5a1baef"
+    },
+    "wallpaper": {
+     "path": "themes/blood-city-v1/1/wallpaper.webp",
+     "sha256": "27a6675556e683cba7fd8cb2b88e47a15db2ba0efa06ab87f547f5ecd8c9a673"
+    }
+   }
+  }
+ ]
 }

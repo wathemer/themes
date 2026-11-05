@@ -1,0 +1,65 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1793768583164,
+  "appVersion": "2.0.1-stable",
+  "glass": {
+    "displace": 20,
+    "blur": 5,
+    "tint": 8,
+    "enabled": true,
+    "saturation": 105,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 20,
+    "smallOptics": true,
+    "rim": 13,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 0,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 25,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 30,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 20,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_31"},
+  "format": 1,
+  "name": "BloodCityV1",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": true,
+    "font_map_monospace": true,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "materialized",
+    "outgoing": "materialized"
+  },
+  "colors": {},
+  "font": {
+    "file": false,
+    "kind": "stock",
+    "name": "",
+    "id": ""
+  }
+}
