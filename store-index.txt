@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQDuepDDfmtgI9YK9T1OAc62eJdDmiXtwGeJ+yxYCkYaOwIgVsGruVgJwcttLuZrCP45loBx0iD0/I/aMuKLoJ1rUEc=
+WATHEMER-STORE 1 a48cf502 MEYCIQCgM1FMYj6YesshGEeabrwpSjbPUTRw52joypazN1gwHwIhAMP2yz4wFwJC2o12YErLRgysT4NjTpKbPl/AcWm3kXZi
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 16,
- "generated": "2026-11-30T05:58:22Z",
+ "serial": 17,
+ "generated": "2026-11-30T05:59:49Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,51 @@ WATHEMER-STORE 1 a48cf502 MEUCIQDuepDDfmtgI9YK9T1OAc62eJdDmiXtwGeJ+yxYCkYaOwIgVs
   }
  ],
  "themes": [
+  {
+   "id": "herbarium",
+   "version": 1,
+   "name": "Herbarium",
+   "author": "WaThemer",
+   "description": "Pressed ferns and leaves on dark olive paper with sage green accents and the Lato font.",
+   "category": "colours",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/herbarium-v1/herbarium-v1.wathemer",
+    "size": 11881681,
+    "sha256": "6b2dbba7535f9e9317f8f21f14fb2bab8a183b7548df9696db80bfa4177213db"
+   },
+   "thumb": {
+    "path": "themes/herbarium/1/thumb.webp",
+    "sha256": "a78e0273df591f2b5fe238ef735bfd17e4c4d2fad104e0534d75363671b92237"
+   },
+   "shots": [
+    {
+     "path": "themes/herbarium/1/shot-1.webp",
+     "sha256": "f0466178dfde5d5533096894af84eb3e7598f38c7f33a09c9c39909c3b48e787"
+    },
+    {
+     "path": "themes/herbarium/1/shot-2.webp",
+     "sha256": "46322fcb207d24aeb2aac309e9b7d7ef903d318ada4697f51ea60efd90e68c6e"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/herbarium/1/theme.json",
+     "sha256": "aed45800859896091996630d7e36ae9deb8a90b7db3b3162ef88e5d6c92b971e"
+    },
+    "wallpaper": {
+     "path": "themes/herbarium/1/wallpaper.webp",
+     "sha256": "fd2dca468f6a8f53065cef53e894cd4c14f479ab0fdfd402cccd3149ee2f74c6"
+    }
+   }
+  },
   {
    "id": "blueprint",
    "version": 1,

@@ -1,0 +1,78 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807145,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 25,
+    "blur": 9,
+    "tint": 8,
+    "enabled": false,
+    "saturation": 110,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 13,
+    "oneBlur": true,
+    "radius": 20,
+    "liveClarity": false,
+    "shapedBubbles": true,
+    "rimAngle": 90,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": false,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 20,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 50,
+    "gamma": 75,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 25,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_76"},
+  "format": 1,
+  "name": "Herbarium",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "fmios_wapaper",
+    "outgoing": "fmios_wapaper"
+  },
+  "colors": {
+    "bubble_left": "#ff1b2216",
+    "bubble_right_date": "#ffc4bea6",
+    "link_color": "#ffd9c27a",
+    "background_color": "#ff141a10",
+    "unread_count_text": "#ff141a10",
+    "bubble_right": "#ff35452a",
+    "unread_accent": "#ffa8c686",
+    "text_color": "#fff1e9d6",
+    "bubble_left_date": "#ffb7b09a",
+    "primary_color": "#ffa8c686",
+    "bubble_left_text": "#fff1e9d6",
+    "bubble_right_text": "#fff1e9d6"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "lato"
+  }
+}
