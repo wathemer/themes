@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEQCIFR33Bp98RwmKyxS6LEC8H7HAJirUhL5fDI4WjB6bveQAiBdgXtvlMCiAGZIV9c4vjQ2qvHnNTQimYc6j6QXhxTEsg==
+WATHEMER-STORE 1 a48cf502 MEUCIF3C+HjzB5r76/zZstHR450Tb2eEGAWfeFMNEcuPkDIXAiEAw2rxOsdAUH7lh+UD2GNEKdAWxzhj734CabpU37Nxylg=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 10,
- "generated": "2026-11-30T05:47:51Z",
+ "serial": 11,
+ "generated": "2026-11-30T05:49:09Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,52 @@ WATHEMER-STORE 1 a48cf502 MEQCIFR33Bp98RwmKyxS6LEC8H7HAJirUhL5fDI4WjB6bveQAiBdgX
   }
  ],
  "themes": [
+  {
+   "id": "lantern-street",
+   "version": 1,
+   "name": "Lantern Street",
+   "author": "WaThemer",
+   "description": "Rain-wet lantern street at night with Liquid Glass, warm red accents and traffic light ticks.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/lantern-street-v1/lantern-street-v1.wathemer",
+    "size": 10194736,
+    "sha256": "e53b1b3790c88fd9713d7e318e13ba3c803e5440e09cf18d300e27664bcd73bf"
+   },
+   "thumb": {
+    "path": "themes/lantern-street/1/thumb.webp",
+    "sha256": "51b4a51e077c92587c3a8473d504fa34bd6832e96049d5a6b9a72635fa885908"
+   },
+   "shots": [
+    {
+     "path": "themes/lantern-street/1/shot-1.webp",
+     "sha256": "058b25981295716d5a6243168e50e5b04ea0f3b07d81f2c253e5457d0bf08407"
+    },
+    {
+     "path": "themes/lantern-street/1/shot-2.webp",
+     "sha256": "bbe7d4422376463b352e488ba8d16f09c0d943bfa058fe659c992516f47c0f8e"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/lantern-street/1/theme.json",
+     "sha256": "ad4f0cbc239b2c6720f2761367684a4ac855fdb6662128276d1d6b865e79a85d"
+    },
+    "wallpaper": {
+     "path": "themes/lantern-street/1/wallpaper.webp",
+     "sha256": "b3ac507bc24b161da87abd7ccaedf52a413c63c24f3feda1ac6bbe7569e41a4c"
+    }
+   }
+  },
   {
    "id": "koi-pond",
    "version": 1,

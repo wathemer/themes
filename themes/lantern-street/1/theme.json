@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807086,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 22,
+    "blur": 8,
+    "tint": 12,
+    "enabled": true,
+    "saturation": 115,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 20,
+    "smallOptics": true,
+    "rim": 14,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 70,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 25,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 35,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 20,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_35"},
+  "format": 1,
+  "name": "Lantern Street",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "fmios_gabisqua",
+    "outgoing": "fmios_gabisqua"
+  },
+  "colors": {
+    "link_color": "#ffffb36b",
+    "background_color": "#ff0d0f1f",
+    "unread_count_text": "#ff0d0f1f",
+    "unread_accent": "#ffe5534b",
+    "text_color": "#fff3ece2",
+    "primary_color": "#ffe5534b"
+  },
+  "font": {
+    "file": false,
+    "kind": "stock",
+    "name": "",
+    "id": ""
+  }
+}
