@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEQCIFHcmhrOpuTlg6fbyFu7kdAxB/h6hyBY0M5+N/Ft/dOCAiBbe7GVjc1O6JpNXKkOZbwCeyFejK76YoRo0s5BY4F/KQ==
+WATHEMER-STORE 1 a48cf502 MEUCIGYxjMyBKbuJA0EJBYdnGUa+s/DHI4Tfk1tHjXAbr3LAAiEA0RxjR5qpZTbptQPrq94GnB54g1lC3okUgr4ot7lL+NY=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 4,
- "generated": "2026-11-30T05:35:40Z",
+ "serial": 5,
+ "generated": "2026-11-30T05:37:04Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,56 @@ WATHEMER-STORE 1 a48cf502 MEQCIFHcmhrOpuTlg6fbyFu7kdAxB/h6hyBY0M5+N/Ft/dOCAiBbe7
   }
  ],
  "themes": [
+  {
+   "id": "liquid-chrome",
+   "version": 1,
+   "name": "Liquid Chrome",
+   "author": "WaThemer",
+   "description": "Liquid chrome wallpaper with New Glass Style, lavender accents and rounded bubbles.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/liquid-chrome-v1/liquid-chrome-v1.wathemer",
+    "size": 6750592,
+    "sha256": "e06038199af8d9d3fe20f1a18aec8ea02d1e40e0585ec5fb678f38db74b2f9ab"
+   },
+   "thumb": {
+    "path": "themes/liquid-chrome/1/thumb.webp",
+    "sha256": "e88a76888ff5291f6417b6597bdeb2db13d1eec7b6ff9597ac4509facffa7025"
+   },
+   "shots": [
+    {
+     "path": "themes/liquid-chrome/1/shot-1.webp",
+     "sha256": "1814382d2fb2187b0eddddcc9c0e6016301cc04abd52409e53886a3b3b5a0032"
+    },
+    {
+     "path": "themes/liquid-chrome/1/shot-2.webp",
+     "sha256": "e12924ad1d64ae653c2764f7e7b7c94c6bf68e3d401cd92a2a2cb9d2a4be8692"
+    },
+    {
+     "path": "themes/liquid-chrome/1/shot-3.webp",
+     "sha256": "68e33b344e99a907e7ccd5efa4dae567199f1b3c9f08c2669dffe2d3375e6362"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/liquid-chrome/1/theme.json",
+     "sha256": "0e3d45c37c8b252c83641f08fe4355103363ab072c263e3a98028989d6eec943"
+    },
+    "wallpaper": {
+     "path": "themes/liquid-chrome/1/wallpaper.webp",
+     "sha256": "bd61247488f178b357ae956149cd21f750c94f0de52682d44e26d917caa039f7"
+    }
+   }
+  },
   {
    "id": "gamma-burst",
    "version": 1,

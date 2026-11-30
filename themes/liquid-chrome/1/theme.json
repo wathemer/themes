@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807065,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 28,
+    "blur": 7,
+    "tint": 6,
+    "enabled": true,
+    "saturation": 120,
+    "rowOptics": true,
+    "iosStyle": true,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 16,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 28,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 35,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 0,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_47"},
+  "format": 1,
+  "name": "Liquid Chrome",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "fmios_gabisqua",
+    "outgoing": "fmios_gabisqua"
+  },
+  "colors": {
+    "link_color": "#ff8fe3ff",
+    "background_color": "#ff08080b",
+    "unread_count_text": "#ff08080b",
+    "unread_accent": "#ffb49cff",
+    "text_color": "#fff1f0f5",
+    "primary_color": "#ffb49cff"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "inter"
+  }
+}
