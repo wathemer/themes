@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIFY0Bdx5GoPovCTpyOKbx1Cmv4unEFMcW8kp1YIaMEokAiEAsVHOaq1d21Czx3Bdoqc2/G5u8huA8spCBepkvCZXQxM=
+WATHEMER-STORE 1 a48cf502 MEQCIFR33Bp98RwmKyxS6LEC8H7HAJirUhL5fDI4WjB6bveQAiBdgXtvlMCiAGZIV9c4vjQ2qvHnNTQimYc6j6QXhxTEsg==
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 9,
- "generated": "2026-11-30T05:46:31Z",
+ "serial": 10,
+ "generated": "2026-11-30T05:47:51Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,52 @@ WATHEMER-STORE 1 a48cf502 MEUCIFY0Bdx5GoPovCTpyOKbx1Cmv4unEFMcW8kp1YIaMEokAiEAsV
   }
  ],
  "themes": [
+  {
+   "id": "koi-pond",
+   "version": 1,
+   "name": "Koi Pond",
+   "author": "WaThemer",
+   "description": "Koi pond seen from above with Liquid Glass, coral accents, round bubbles and the Nunito font.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/koi-pond-v1/koi-pond-v1.wathemer",
+    "size": 8969721,
+    "sha256": "c787f37d88e3991d6e13ed3759e8ca549cf6451a3eb060a21ccb9fae2f5dec27"
+   },
+   "thumb": {
+    "path": "themes/koi-pond/1/thumb.webp",
+    "sha256": "7f59a49f92159016361ecb6e9a3e996f504ffc89705c8ae2c6e1f784717f98a3"
+   },
+   "shots": [
+    {
+     "path": "themes/koi-pond/1/shot-1.webp",
+     "sha256": "4643ec2e72c3ab582929734fbf6948f5c5d880d61aa4148504e8a2eecdc36e4d"
+    },
+    {
+     "path": "themes/koi-pond/1/shot-2.webp",
+     "sha256": "2573bc896c5c9b73644a9f82ca65832e1de78f0d044832c3885ee56768419e03"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/koi-pond/1/theme.json",
+     "sha256": "e54c701d84cfeff06fdd3fdc42f0afcc8775052af1cbea4d13e585ab242f317e"
+    },
+    "wallpaper": {
+     "path": "themes/koi-pond/1/wallpaper.webp",
+     "sha256": "08516d3d4729a9504fc1fb9ea3226d3c47472f1b90d5fe713c4636ec21b5a4b6"
+    }
+   }
+  },
   {
    "id": "aurora-fjord",
    "version": 1,
