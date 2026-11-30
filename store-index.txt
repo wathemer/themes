@@ -1,10 +1,10 @@
-WATHEMER-STORE 1 a48cf502 MEYCIQDseL4FFl0g+ucZsj/bJJh7OBVgzbLXlksYdR/x0m9t2gIhAKZExd2cD+qlgqzuPIfnaQa92RoFs1f1Um1AA7MfLF5B
+WATHEMER-STORE 1 a48cf502 MEQCIFHcmhrOpuTlg6fbyFu7kdAxB/h6hyBY0M5+N/Ft/dOCAiBbe7GVjc1O6JpNXKkOZbwCeyFejK76YoRo0s5BY4F/KQ==
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 3,
- "generated": "2026-11-05T13:12:44Z",
- "expires": "2027-05-04",
+ "serial": 4,
+ "generated": "2026-11-30T05:35:40Z",
+ "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
   {
@@ -17,6 +17,56 @@ WATHEMER-STORE 1 a48cf502 MEYCIQDseL4FFl0g+ucZsj/bJJh7OBVgzbLXlksYdR/x0m9t2gIhAK
   }
  ],
  "themes": [
+  {
+   "id": "gamma-burst",
+   "version": 1,
+   "name": "Gamma Burst",
+   "author": "WaThemer",
+   "description": "Cosmic gamma burst wallpaper with New Glass Style, icy blue accents and iOS bubbles.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/gamma-burst-v1/gamma-burst-v1.wathemer",
+    "size": 9146511,
+    "sha256": "642c183966be4da8d922fc74543da1a40bbd30d0ced546a05e40fc0be4efbd47"
+   },
+   "thumb": {
+    "path": "themes/gamma-burst/1/thumb.webp",
+    "sha256": "7f996cdfdb2f2839c46b78314437e16ae90670a75b1ee7fcb07f9c0ef4cbe6c7"
+   },
+   "shots": [
+    {
+     "path": "themes/gamma-burst/1/shot-1.webp",
+     "sha256": "268ea908190632e4e7c2e60f46835009df9f1c0c176974087af409c4d729513c"
+    },
+    {
+     "path": "themes/gamma-burst/1/shot-2.webp",
+     "sha256": "428a3aa830f3d8efcbb68c1b0f67a67b7979f6e4618a43cd982ecbc1fcb98121"
+    },
+    {
+     "path": "themes/gamma-burst/1/shot-3.webp",
+     "sha256": "dce7d94eb161cb28f6c0170dd5769a929ccb9b69864b39fb2bd9899fbfeb499b"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/gamma-burst/1/theme.json",
+     "sha256": "b957ffe2288f5bd8b1f46b0c5e932b002978c4e2a8f2f8ebb55c18400a514836"
+    },
+    "wallpaper": {
+     "path": "themes/gamma-burst/1/wallpaper.webp",
+     "sha256": "ee3964cba47a400211dd39b8fefca02ec2f1be1b64399e9920897b66b005d9ac"
+    }
+   }
+  },
   {
    "id": "blood-city-v1",
    "version": 1,

@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807057,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 25,
+    "blur": 7,
+    "tint": 6,
+    "enabled": true,
+    "saturation": 125,
+    "rowOptics": true,
+    "iosStyle": true,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 15,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 65,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 25,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 40,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 0,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_41"},
+  "format": 1,
+  "name": "Gamma Burst",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "cvios",
+    "outgoing": "cvios"
+  },
+  "colors": {
+    "link_color": "#ffb49cff",
+    "background_color": "#ff04050c",
+    "unread_count_text": "#ff04050c",
+    "unread_accent": "#ff6ec8ff",
+    "text_color": "#ffeef2ff",
+    "primary_color": "#ff6ec8ff"
+  },
+  "font": {
+    "file": false,
+    "kind": "stock",
+    "name": "",
+    "id": ""
+  }
+}
