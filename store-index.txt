@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIHbvDZfDIEckMngvSJuMXnLDC8gbRwbSrQINxBSSNbSUAiEAuMIMODR5P9TvLppjAjUlLcqFBUaP6p4V3Wvwe0Vx164=
+WATHEMER-STORE 1 a48cf502 MEQCICqEOosp1lTo6rYoxneaNQNCsX/IurnOjYGADBrZnWMeAiAqtBInecFqk229Y1iD1c7LV/OPXcLx02aKSS4SYQPXQQ==
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 14,
- "generated": "2026-11-30T05:53:54Z",
+ "serial": 15,
+ "generated": "2026-11-30T05:56:42Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,52 @@ WATHEMER-STORE 1 a48cf502 MEUCIHbvDZfDIEckMngvSJuMXnLDC8gbRwbSrQINxBSSNbSUAiEAuM
   }
  ],
  "themes": [
+  {
+   "id": "obsidian",
+   "version": 1,
+   "name": "Obsidian",
+   "author": "WaThemer",
+   "description": "Black obsidian glass waves with Liquid Glass, violet accents and chevron ticks.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/obsidian-v1/obsidian-v1.wathemer",
+    "size": 4797882,
+    "sha256": "0a4908f51f39096db475656a0bb65bafbc21b745f35f0fe88b46f62fc73904a7"
+   },
+   "thumb": {
+    "path": "themes/obsidian/1/thumb.webp",
+    "sha256": "5633f21b4c31648942174c89452522c8d334fa6a955c7ec01593e1edfc848c2d"
+   },
+   "shots": [
+    {
+     "path": "themes/obsidian/1/shot-1.webp",
+     "sha256": "0d751babf83e3b8063648afd210967414c34573f492db651c225570c4cce8389"
+    },
+    {
+     "path": "themes/obsidian/1/shot-2.webp",
+     "sha256": "b927cb8543803f3104317c1ff4b2c45522ae4e852333d4c6fed15676adbe4d72"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/obsidian/1/theme.json",
+     "sha256": "e8f995abf84334e5b9f282c656553e11ba672c8d0ba392bdc84c95caa5d914cd"
+    },
+    "wallpaper": {
+     "path": "themes/obsidian/1/wallpaper.webp",
+     "sha256": "451cc776a3e002f82860ffadd461baf042bddb92609b2ef1342e3e000a6b7d9b"
+    }
+   }
+  },
   {
    "id": "molten",
    "version": 1,
