@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQCKPTpxw7QaIYxWr1JK+99hZZ14iRmhoh+AOJDx6Ufu3wIgFhjfHJ2oNmhuLQIMBEUS0+Hgn2ezTpPAZpzTFSduy4g=
+WATHEMER-STORE 1 a48cf502 MEQCIGmibPs2PfrRWXGhZDYHPcEPEsISk7IV9uE+qdiu/mKoAiAcUjTIylMOikR6kJvvLRtljKbR/ICwvqMbeWUZWzVSRQ==
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 12,
- "generated": "2026-11-30T05:51:02Z",
+ "serial": 13,
+ "generated": "2026-11-30T05:52:24Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,52 @@ WATHEMER-STORE 1 a48cf502 MEUCIQCKPTpxw7QaIYxWr1JK+99hZZ14iRmhoh+AOJDx6Ufu3wIgFh
   }
  ],
  "themes": [
+  {
+   "id": "matte-ridges",
+   "version": 1,
+   "name": "Matte Ridges",
+   "author": "WaThemer",
+   "description": "Matte blue mountain ridges under a crescent moon with Liquid Glass, soft teal accents and the Lato font.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/matte-ridges-v1/matte-ridges-v1.wathemer",
+    "size": 2210901,
+    "sha256": "a7d7a8060875561fab4327f294f1635c7c738a27e10c4f18581c7f28d185629a"
+   },
+   "thumb": {
+    "path": "themes/matte-ridges/1/thumb.webp",
+    "sha256": "4825981d2c3a92d341dcaa1266a9d890325b3b148e9fcd55064f30db33845634"
+   },
+   "shots": [
+    {
+     "path": "themes/matte-ridges/1/shot-1.webp",
+     "sha256": "be7e1b69e3ee82453f126853e56eb18c4df35b94c9c7a5a25969bc8befc203e7"
+    },
+    {
+     "path": "themes/matte-ridges/1/shot-2.webp",
+     "sha256": "4c2327c4c221a3de0e3b48d3574c057b6e9c1b8763a6c066b815e8106584f486"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/matte-ridges/1/theme.json",
+     "sha256": "591c6efede57c38262a0ef403b983700605c14a457f6d18f93ba72f253f4c1a3"
+    },
+    "wallpaper": {
+     "path": "themes/matte-ridges/1/wallpaper.webp",
+     "sha256": "9fd5c33d5af25384f3407ab00d2c9a6fc574a5b48e963c68c582bca96698382e"
+    }
+   }
+  },
   {
    "id": "marbling",
    "version": 1,

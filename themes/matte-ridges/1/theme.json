@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807120,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 22,
+    "blur": 8,
+    "tint": 8,
+    "enabled": true,
+    "saturation": 110,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 13,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 22,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 25,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 5,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_31"},
+  "format": 1,
+  "name": "Matte Ridges",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "fmios_mood",
+    "outgoing": "fmios_mood"
+  },
+  "colors": {
+    "link_color": "#ff9cc4ff",
+    "background_color": "#ff0b1424",
+    "unread_count_text": "#ff0b1424",
+    "unread_accent": "#ff7fc8c0",
+    "text_color": "#ffe6eef5",
+    "primary_color": "#ff7fc8c0"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "lato"
+  }
+}
