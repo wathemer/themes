@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEQCICqEOosp1lTo6rYoxneaNQNCsX/IurnOjYGADBrZnWMeAiAqtBInecFqk229Y1iD1c7LV/OPXcLx02aKSS4SYQPXQQ==
+WATHEMER-STORE 1 a48cf502 MEUCIQDuepDDfmtgI9YK9T1OAc62eJdDmiXtwGeJ+yxYCkYaOwIgVsGruVgJwcttLuZrCP45loBx0iD0/I/aMuKLoJ1rUEc=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 15,
- "generated": "2026-11-30T05:56:42Z",
+ "serial": 16,
+ "generated": "2026-11-30T05:58:22Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,52 @@ WATHEMER-STORE 1 a48cf502 MEQCICqEOosp1lTo6rYoxneaNQNCsX/IurnOjYGADBrZnWMeAiAqtB
   }
  ],
  "themes": [
+  {
+   "id": "blueprint",
+   "version": 1,
+   "name": "Blueprint",
+   "author": "WaThemer",
+   "description": "Technical blueprint drawings with orange accents, square ticks and the IBM Plex Mono font.",
+   "category": "colours",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 2,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "font"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/blueprint-v1/blueprint-v1.wathemer",
+    "size": 9890721,
+    "sha256": "0ebcd1c590ea8a98e8ba2acde56609c0b0502a9e46fb2dbd6880cfead859f581"
+   },
+   "thumb": {
+    "path": "themes/blueprint/1/thumb.webp",
+    "sha256": "1ac21b64a13ade208ef01a156554576b7068f1da0bf859a09061a213c33e3bd3"
+   },
+   "shots": [
+    {
+     "path": "themes/blueprint/1/shot-1.webp",
+     "sha256": "cae19771f255e0c397d10154ed2de63dac152eca6999e735467cca35a6a4e000"
+    },
+    {
+     "path": "themes/blueprint/1/shot-2.webp",
+     "sha256": "e4e036c8fb2bd8b82a2c5bba3f78bc39e14d49de91851c302f7dd512281e85fb"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/blueprint/1/theme.json",
+     "sha256": "6f346f38318621a0d79dbfc040df239c997e36032e8b4a076644f20a1480d42d"
+    },
+    "wallpaper": {
+     "path": "themes/blueprint/1/wallpaper.webp",
+     "sha256": "15ff812e2e5f7cd4dc9c950771e949a102461f3477c1804dc2c7a2592f317ba3"
+    }
+   }
+  },
   {
    "id": "obsidian",
    "version": 1,

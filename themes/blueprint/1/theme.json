@@ -1,0 +1,78 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807126,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 25,
+    "blur": 9,
+    "tint": 8,
+    "enabled": false,
+    "saturation": 110,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 13,
+    "oneBlur": true,
+    "radius": 20,
+    "liveClarity": false,
+    "shapedBubbles": true,
+    "rimAngle": 90,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": false,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 20,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 50,
+    "gamma": 75,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 20,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_18"},
+  "format": 2,
+  "name": "Blueprint",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": true,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "fmios_dual",
+    "outgoing": "fmios_dual"
+  },
+  "colors": {
+    "bubble_left": "#ff0b213b",
+    "bubble_right_date": "#ffb9cce3",
+    "link_color": "#ffffb070",
+    "background_color": "#ff0f2a4a",
+    "unread_count_text": "#ff0f2a4a",
+    "bubble_right": "#ff1f4c7a",
+    "unread_accent": "#ffff7a1a",
+    "text_color": "#ffeaf2ff",
+    "bubble_left_date": "#ff9fb6d1",
+    "primary_color": "#ffff7a1a",
+    "bubble_left_text": "#ffeaf2ff",
+    "bubble_right_text": "#ffffffff"
+  },
+  "font": {
+    "file": true,
+    "kind": "user",
+    "name": "IBM Plex Mono",
+    "id": ""
+  }
+}
