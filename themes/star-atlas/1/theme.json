@@ -1,0 +1,78 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807136,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 25,
+    "blur": 9,
+    "tint": 8,
+    "enabled": false,
+    "saturation": 110,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 13,
+    "oneBlur": true,
+    "radius": 20,
+    "liveClarity": false,
+    "shapedBubbles": true,
+    "rimAngle": 90,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": false,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 20,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 50,
+    "gamma": 75,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 20,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_60"},
+  "format": 1,
+  "name": "Star Atlas",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "fmios_mood",
+    "outgoing": "fmios_mood"
+  },
+  "colors": {
+    "bubble_left": "#ff0e1640",
+    "bubble_right_date": "#ffc9c2ae",
+    "link_color": "#fff0d48a",
+    "background_color": "#ff0a1030",
+    "unread_count_text": "#ff0a1030",
+    "bubble_right": "#ff26305e",
+    "unread_accent": "#ffe0b95b",
+    "text_color": "#fff3eedc",
+    "bubble_left_date": "#ffb9b2a0",
+    "primary_color": "#ffe0b95b",
+    "bubble_left_text": "#fff3eedc",
+    "bubble_right_text": "#fff3eedc"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "arvo"
+  }
+}
