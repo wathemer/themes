@@ -1,0 +1,81 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807166,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 25,
+    "blur": 9,
+    "tint": 8,
+    "enabled": false,
+    "saturation": 110,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 13,
+    "oneBlur": true,
+    "radius": 20,
+    "liveClarity": false,
+    "shapedBubbles": true,
+    "rimAngle": 90,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": false,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 20,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 50,
+    "gamma": 75,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": false,
+    "dim": 0,
+    "blur": 0,
+    "enabled": false
+  },
+  "ticks": {"style": null},
+  "format": 2,
+  "name": "Phosphor",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": true,
+    "font_map_monospace": true,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "aranbor",
+    "outgoing": "aranbor"
+  },
+  "colors": {
+    "override_status_bar_bg": "#ff0b0904",
+    "primary_color": "#ffffb000",
+    "tick_unseen_color": "#ff8c6a2e",
+    "bubble_left": "#ffffb000",
+    "bubble_right_date": "#ffc9a45e",
+    "link_color": "#ffffe0a3",
+    "tick_seen_color": "#ffffd27f",
+    "background_color": "#ff0b0904",
+    "unread_count_text": "#ff0b0904",
+    "bubble_right": "#ffffd27f",
+    "unread_accent": "#ffffb000",
+    "text_color": "#ffffc46b",
+    "bubble_left_date": "#ffb98a3c",
+    "bubble_left_text": "#ffffc46b",
+    "bubble_right_text": "#ffffd9a0"
+  },
+  "font": {
+    "file": true,
+    "kind": "user",
+    "name": "VT323",
+    "id": ""
+  }
+}

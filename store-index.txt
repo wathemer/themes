@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQCmhE4AfcmhDiUkg3XLqo6+QOIJo6485kQ4gpH2J1bIYgIgFzCtTLRVHY7Z9Z4WSafnwM/hdbq9LDO/B54Khgvw0YY=
+WATHEMER-STORE 1 a48cf502 MEYCIQCWo9lVNAG8Ru3/yuAjmVboYamy/k8EJpIUjV6gMa633AIhAPsyz3xJgPFpJ6LMBlD5xuzqGVt6zc7fJHEkmlONjtuq
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 20,
- "generated": "2026-11-30T06:09:58Z",
+ "serial": 21,
+ "generated": "2026-11-30T06:11:38Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,47 @@ WATHEMER-STORE 1 a48cf502 MEUCIQCmhE4AfcmhDiUkg3XLqo6+QOIJo6485kQ4gpH2J1bIYgIgFz
   }
  ],
  "themes": [
+  {
+   "id": "phosphor",
+   "version": 1,
+   "name": "Phosphor",
+   "author": "WaThemer",
+   "description": "Amber terminal glow on black with outlined bubbles and the VT323 terminal font.",
+   "category": "colours",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 2,
+   "minApp": 245,
+   "carries": [
+    "font"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/phosphor-v1/phosphor-v1.wathemer",
+    "size": 44533,
+    "sha256": "91c3cca370b2dec750c4b60c56ac1d583fd43b4a12b04e7b5475bf7603a109e3"
+   },
+   "thumb": {
+    "path": "themes/phosphor/1/thumb.webp",
+    "sha256": "d76dccdc75833917d60804532ca66d2b3084d2b75480d051f8c617b8a921bacd"
+   },
+   "shots": [
+    {
+     "path": "themes/phosphor/1/shot-1.webp",
+     "sha256": "812818374acd595e48c92bd6d56fdd4e19ae819f93743faf3c8d34fe703b9a2b"
+    },
+    {
+     "path": "themes/phosphor/1/shot-2.webp",
+     "sha256": "8925a63d5f4129019c85f9153f8fdd4c9551ce2a50442c84b0a06e6d7f9c49b2"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/phosphor/1/theme.json",
+     "sha256": "a6a6c4689778cfe17b14b8655c993f521046acd25cf4ec520c4dc57c88565d7e"
+    }
+   }
+  },
   {
    "id": "orchard",
    "version": 1,
