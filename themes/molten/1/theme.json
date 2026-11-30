@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807077,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 25,
+    "blur": 8,
+    "tint": 10,
+    "enabled": true,
+    "saturation": 120,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 20,
+    "smallOptics": true,
+    "rim": 15,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 65,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 25,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 40,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 10,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_15"},
+  "format": 1,
+  "name": "Molten",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "rcburbuja5",
+    "outgoing": "rcburbuja5"
+  },
+  "colors": {
+    "link_color": "#ffffc48a",
+    "background_color": "#ff120b08",
+    "unread_count_text": "#ff120b08",
+    "unread_accent": "#fff2a65a",
+    "text_color": "#fff6ece3",
+    "primary_color": "#fff2a65a"
+  },
+  "font": {
+    "file": false,
+    "kind": "stock",
+    "name": "",
+    "id": ""
+  }
+}

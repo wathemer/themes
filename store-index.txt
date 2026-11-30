@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEQCIGmibPs2PfrRWXGhZDYHPcEPEsISk7IV9uE+qdiu/mKoAiAcUjTIylMOikR6kJvvLRtljKbR/ICwvqMbeWUZWzVSRQ==
+WATHEMER-STORE 1 a48cf502 MEUCIHbvDZfDIEckMngvSJuMXnLDC8gbRwbSrQINxBSSNbSUAiEAuMIMODR5P9TvLppjAjUlLcqFBUaP6p4V3Wvwe0Vx164=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 13,
- "generated": "2026-11-30T05:52:24Z",
+ "serial": 14,
+ "generated": "2026-11-30T05:53:54Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,52 @@ WATHEMER-STORE 1 a48cf502 MEQCIGmibPs2PfrRWXGhZDYHPcEPEsISk7IV9uE+qdiu/mKoAiAcUj
   }
  ],
  "themes": [
+  {
+   "id": "molten",
+   "version": 1,
+   "name": "Molten",
+   "author": "WaThemer",
+   "description": "Molten gold waves on dark rock with Liquid Glass, amber accents and slash ticks.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/molten-v1/molten-v1.wathemer",
+    "size": 9922744,
+    "sha256": "3cd7fdb4f4d7d6dc7ef21ff7fe3651a6d9fb72f04f9da27319e08bc77a697061"
+   },
+   "thumb": {
+    "path": "themes/molten/1/thumb.webp",
+    "sha256": "f7e94fb095057a763593191c2f862b00367995861c25da6d4ecd35012d8bf547"
+   },
+   "shots": [
+    {
+     "path": "themes/molten/1/shot-1.webp",
+     "sha256": "c100104d7336e3fdda59ddc99364ed3581a047374c18d0bc7f020afa7459f9a0"
+    },
+    {
+     "path": "themes/molten/1/shot-2.webp",
+     "sha256": "4239a6fc8af8d87256c73bf30400af121b31271b0f7fb890a6036bfe7dd8b58b"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/molten/1/theme.json",
+     "sha256": "417f38a38cfaae16317709d12d9551fc7cc8b71dacb67b43ce4c2d8b9e14297e"
+    },
+    "wallpaper": {
+     "path": "themes/molten/1/wallpaper.webp",
+     "sha256": "ed618eebe4c4bbd234ed49ad3867aa7d64f62724d58cc89714de1fa3f78fb24e"
+    }
+   }
+  },
   {
    "id": "matte-ridges",
    "version": 1,
