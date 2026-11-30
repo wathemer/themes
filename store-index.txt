@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQDiCxtmee+8kqZUD4YbglTzWd4UlWYdJopZtb7vVC4nzQIge/0bPAiUp4nMJgsMFzOeoDWYZXE7n1Y6E89URGMsoFE=
+WATHEMER-STORE 1 a48cf502 MEUCIFY0Bdx5GoPovCTpyOKbx1Cmv4unEFMcW8kp1YIaMEokAiEAsVHOaq1d21Czx3Bdoqc2/G5u8huA8spCBepkvCZXQxM=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 8,
- "generated": "2026-11-30T05:41:31Z",
+ "serial": 9,
+ "generated": "2026-11-30T05:46:31Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,52 @@ WATHEMER-STORE 1 a48cf502 MEUCIQDiCxtmee+8kqZUD4YbglTzWd4UlWYdJopZtb7vVC4nzQIge/
   }
  ],
  "themes": [
+  {
+   "id": "aurora-fjord",
+   "version": 1,
+   "name": "Aurora Fjord",
+   "author": "WaThemer",
+   "description": "Arctic fjord under the northern lights with Liquid Glass, mint green accents and the Inter font.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/aurora-fjord-v1/aurora-fjord-v1.wathemer",
+    "size": 8677154,
+    "sha256": "d52f8abe05c0a7a663bc6eb840ed71b545dac92e5521edbfb1adbb8f6a292f07"
+   },
+   "thumb": {
+    "path": "themes/aurora-fjord/1/thumb.webp",
+    "sha256": "1c8319bbbd67a1c8c2752c24c58f573144405cd3835097f3e00bffdad9736c16"
+   },
+   "shots": [
+    {
+     "path": "themes/aurora-fjord/1/shot-1.webp",
+     "sha256": "0f867be4622ccf521984dd4b4517eedff191f585f0295895f279561f367461b8"
+    },
+    {
+     "path": "themes/aurora-fjord/1/shot-2.webp",
+     "sha256": "52032e581629b220631d51d2ea49a98f1fc756be1616dfa5103bb17d4c4526f6"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/aurora-fjord/1/theme.json",
+     "sha256": "24ad9f12c9da5417f5de0175dcd07e26f6bf5023425b877d3eafd844c6d8ccc2"
+    },
+    "wallpaper": {
+     "path": "themes/aurora-fjord/1/wallpaper.webp",
+     "sha256": "521b1b8087bb081c21d3d1b27556a10ec2140bdfb57cfe2a0788fefef95db035"
+    }
+   }
+  },
   {
    "id": "afterglow",
    "version": 1,

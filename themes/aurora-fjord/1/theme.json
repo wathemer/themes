@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807092,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 25,
+    "blur": 6,
+    "tint": 8,
+    "enabled": true,
+    "saturation": 125,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 18,
+    "smallOptics": true,
+    "rim": 15,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 70,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 25,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 30,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 5,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_34"},
+  "format": 1,
+  "name": "Aurora Fjord",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "cvios",
+    "outgoing": "cvios"
+  },
+  "colors": {
+    "link_color": "#ff9ad8ff",
+    "background_color": "#ff060b12",
+    "unread_count_text": "#ff060b12",
+    "unread_accent": "#ff5ef2b3",
+    "text_color": "#ffe8f1f4",
+    "primary_color": "#ff5ef2b3"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "inter"
+  }
+}
