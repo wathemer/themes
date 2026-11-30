@@ -1,0 +1,78 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807151,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 25,
+    "blur": 9,
+    "tint": 8,
+    "enabled": false,
+    "saturation": 110,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 13,
+    "oneBlur": true,
+    "radius": 20,
+    "liveClarity": false,
+    "shapedBubbles": true,
+    "rimAngle": 90,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": false,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 20,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 50,
+    "gamma": 75,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 20,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_86"},
+  "format": 1,
+  "name": "Riso",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "fold",
+    "outgoing": "fold"
+  },
+  "colors": {
+    "bubble_left": "#ff1a1a22",
+    "bubble_right_date": "#ffc3ccf5",
+    "link_color": "#ffff8cc6",
+    "background_color": "#ff101012",
+    "unread_count_text": "#ff101012",
+    "bubble_right": "#ff2b3fa8",
+    "unread_accent": "#ffff4fa3",
+    "text_color": "#fff7f3f0",
+    "bubble_left_date": "#ffa8a4ae",
+    "primary_color": "#ffff4fa3",
+    "bubble_left_text": "#fff7f3f0",
+    "bubble_right_text": "#ffffffff"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "rubik"
+  }
+}
