@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807122,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 24,
+    "blur": 8,
+    "tint": 12,
+    "enabled": true,
+    "saturation": 115,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 16,
+    "smallOptics": true,
+    "rim": 14,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 75,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 24,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 25,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 5,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_58"},
+  "format": 1,
+  "name": "Afterglow",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "mbwa_6",
+    "outgoing": "mbwa_6"
+  },
+  "colors": {
+    "link_color": "#ff9ab8ff",
+    "background_color": "#ff0e0b1e",
+    "unread_count_text": "#ff0e0b1e",
+    "unread_accent": "#fff2a7c3",
+    "text_color": "#fff3eef8",
+    "primary_color": "#fff2a7c3"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "nunito"
+  }
+}

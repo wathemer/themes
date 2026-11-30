@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEQCIFtRFleic1vszUD6myl9ZbaToinrf4eGFw3xpnqu9osNAiBqzvd3HF8JvsJN5TxwdBOaRKcKrv3NZo3K0fQJDrgQfA==
+WATHEMER-STORE 1 a48cf502 MEUCIQDiCxtmee+8kqZUD4YbglTzWd4UlWYdJopZtb7vVC4nzQIge/0bPAiUp4nMJgsMFzOeoDWYZXE7n1Y6E89URGMsoFE=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 7,
- "generated": "2026-11-30T05:39:43Z",
+ "serial": 8,
+ "generated": "2026-11-30T05:41:31Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,52 @@ WATHEMER-STORE 1 a48cf502 MEQCIFtRFleic1vszUD6myl9ZbaToinrf4eGFw3xpnqu9osNAiBqzv
   }
  ],
  "themes": [
+  {
+   "id": "afterglow",
+   "version": 1,
+   "name": "Afterglow",
+   "author": "WaThemer",
+   "description": "Anime sunset clouds with Liquid Glass, soft pink accents, star ticks and the Nunito font.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/afterglow-v1/afterglow-v1.wathemer",
+    "size": 7555325,
+    "sha256": "8fb9affc16186b3be92283d1fa43e2046192752550f6ff85caa1e1e0b228be2d"
+   },
+   "thumb": {
+    "path": "themes/afterglow/1/thumb.webp",
+    "sha256": "de2e2d43d8f7eaeab1e6a37b081530c8a7b51b5a22cd634f17ef34b1b09d3e97"
+   },
+   "shots": [
+    {
+     "path": "themes/afterglow/1/shot-1.webp",
+     "sha256": "231f244b26da3491752378b565d4ed75ea3203790fe32faa0ceafc99014b0cc3"
+    },
+    {
+     "path": "themes/afterglow/1/shot-2.webp",
+     "sha256": "439e0051f208e190367c6fd7d7b6ef335139bb7521e5cce3dea93561a35f36a7"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/afterglow/1/theme.json",
+     "sha256": "3cf8f42a973f85ed28a516921b7809e6ddf57a8422bba4acbdb4718dd58fd428"
+    },
+    "wallpaper": {
+     "path": "themes/afterglow/1/wallpaper.webp",
+     "sha256": "453766ad52f52b081a36e46e2507bdbea1a0a0401896712921780d5841227db6"
+    }
+   }
+  },
   {
    "id": "abyss",
    "version": 1,
