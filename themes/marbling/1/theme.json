@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807104,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 26,
+    "blur": 8,
+    "tint": 10,
+    "enabled": true,
+    "saturation": 115,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 18,
+    "smallOptics": true,
+    "rim": 15,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 26,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 30,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 10,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_87"},
+  "format": 1,
+  "name": "Marbling",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "fmios_bdrop",
+    "outgoing": "fmios_bdrop"
+  },
+  "colors": {
+    "link_color": "#ff7fd6c2",
+    "background_color": "#ff061412",
+    "unread_count_text": "#ff061412",
+    "unread_accent": "#ffd4af37",
+    "text_color": "#ffeaf2ee",
+    "primary_color": "#ffd4af37"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "lora"
+  }
+}

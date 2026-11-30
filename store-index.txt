@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIF3C+HjzB5r76/zZstHR450Tb2eEGAWfeFMNEcuPkDIXAiEAw2rxOsdAUH7lh+UD2GNEKdAWxzhj734CabpU37Nxylg=
+WATHEMER-STORE 1 a48cf502 MEUCIQCKPTpxw7QaIYxWr1JK+99hZZ14iRmhoh+AOJDx6Ufu3wIgFhjfHJ2oNmhuLQIMBEUS0+Hgn2ezTpPAZpzTFSduy4g=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 11,
- "generated": "2026-11-30T05:49:09Z",
+ "serial": 12,
+ "generated": "2026-11-30T05:51:02Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,52 @@ WATHEMER-STORE 1 a48cf502 MEUCIF3C+HjzB5r76/zZstHR450Tb2eEGAWfeFMNEcuPkDIXAiEAw2
   }
  ],
  "themes": [
+  {
+   "id": "marbling",
+   "version": 1,
+   "name": "Marbling",
+   "author": "WaThemer",
+   "description": "Teal and gold marbled stone with Liquid Glass, gold accents and the Lora serif font.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/marbling-v1/marbling-v1.wathemer",
+    "size": 10846678,
+    "sha256": "6056c6be852fa889c4a1a349f06309e283cf2fccd0764160d7e5ddf9d3b91fd0"
+   },
+   "thumb": {
+    "path": "themes/marbling/1/thumb.webp",
+    "sha256": "33b2fa31867b3ff9c2fe89d515cae6c81e2d5b527884f760afbb75c4ff263f55"
+   },
+   "shots": [
+    {
+     "path": "themes/marbling/1/shot-1.webp",
+     "sha256": "fc41554f2fc4785453d051918fe6aec52bee0164093c32898a1424f7b8450a05"
+    },
+    {
+     "path": "themes/marbling/1/shot-2.webp",
+     "sha256": "1b417f3ba8f86cdedc54b31ed696dbf3c777e4e2693ba5b01672bed35084d65a"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/marbling/1/theme.json",
+     "sha256": "e4556bec29290b1cdcbca848074561152f267590f9db85d3a2bf4ed4f4a4184c"
+    },
+    "wallpaper": {
+     "path": "themes/marbling/1/wallpaper.webp",
+     "sha256": "18c838253cda8513fbef7835389b882a059cb8e92bb72128faf8318a279aa0db"
+    }
+   }
+  },
   {
    "id": "lantern-street",
    "version": 1,
