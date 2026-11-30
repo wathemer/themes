@@ -1,0 +1,79 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807169,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 25,
+    "blur": 9,
+    "tint": 8,
+    "enabled": false,
+    "saturation": 110,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 13,
+    "oneBlur": true,
+    "radius": 20,
+    "liveClarity": false,
+    "shapedBubbles": true,
+    "rimAngle": 90,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": false,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 20,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 50,
+    "gamma": 75,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": false,
+    "dim": 0,
+    "blur": 0,
+    "enabled": false
+  },
+  "ticks": {"style": "tick_71"},
+  "format": 1,
+  "name": "Orchard",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": true,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "fmios_gosms",
+    "outgoing": "fmios_gosms"
+  },
+  "colors": {
+    "override_status_bar_bg": "#ff1b1118",
+    "primary_color": "#fff4a259",
+    "bubble_left": "#ff2a1b26",
+    "bubble_right_date": "#ffd3b8c3",
+    "link_color": "#fff7c089",
+    "background_color": "#ff1b1118",
+    "unread_count_text": "#ff1b1118",
+    "bubble_right": "#ff5b3a4e",
+    "unread_accent": "#fff4a259",
+    "text_color": "#fff5e6ea",
+    "bubble_left_date": "#ffbfa3ae",
+    "bubble_left_text": "#fff5e6ea",
+    "bubble_right_text": "#fff9ecef"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "poppins"
+  }
+}
