@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807099,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 28,
+    "blur": 7,
+    "tint": 6,
+    "enabled": true,
+    "saturation": 120,
+    "rowOptics": true,
+    "iosStyle": false,
+    "edgeShadow": 16,
+    "smallOptics": true,
+    "rim": 16,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 60,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 28,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 50,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 5,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_78"},
+  "format": 1,
+  "name": "Abyss",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "rcfancy",
+    "outgoing": "rcfancy"
+  },
+  "colors": {
+    "link_color": "#ff7ff5f0",
+    "background_color": "#ff030a14",
+    "unread_count_text": "#ff030a14",
+    "unread_accent": "#ff3ee6e0",
+    "text_color": "#ffe2f3f7",
+    "primary_color": "#ff3ee6e0"
+  },
+  "font": {
+    "file": false,
+    "kind": "stock",
+    "name": "",
+    "id": ""
+  }
+}
