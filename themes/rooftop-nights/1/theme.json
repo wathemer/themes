@@ -1,0 +1,72 @@
+{
+  "app": "WaThemer",
+  "createdAt": 1795969807071,
+  "appVersion": "3.0.0",
+  "glass": {
+    "displace": 22,
+    "blur": 7,
+    "tint": 8,
+    "enabled": true,
+    "saturation": 115,
+    "rowOptics": true,
+    "iosStyle": true,
+    "edgeShadow": 15,
+    "smallOptics": true,
+    "rim": 14,
+    "oneBlur": true,
+    "radius": 25,
+    "liveClarity": true,
+    "shapedBubbles": true,
+    "rimAngle": 85,
+    "navDroplet": true,
+    "brightCap": 55,
+    "bubbleMerge": true,
+    "popupMorph": true,
+    "immersiveNav": true,
+    "linearCopy": true,
+    "assemble": true,
+    "bevel": 22,
+    "huedTint": true,
+    "mediaViewer": true,
+    "edgeClarity": 25,
+    "glow": 35,
+    "gamma": 100,
+    "stillSkipsScroll": true,
+    "rimWidth": 2
+  },
+  "wallpaper": {
+    "image": true,
+    "dim": 0,
+    "blur": 0,
+    "enabled": true
+  },
+  "ticks": {"style": "tick_81"},
+  "format": 1,
+  "name": "Rooftop Nights",
+  "flags": {
+    "ios_icon_pack": false,
+    "system_bar_auto_icons": true,
+    "effect_snow": false,
+    "system_bars_enabled": false,
+    "font_map_monospace": false,
+    "chatlist_divider": false
+  },
+  "bubbles": {
+    "incoming": "mbwa_0",
+    "outgoing": "mbwa_0"
+  },
+  "colors": {
+    "link_color": "#ff8ec5ff",
+    "background_color": "#ff070b1c",
+    "unread_count_text": "#ff070b1c",
+    "unread_accent": "#ffffb35c",
+    "text_color": "#ffeef0fa",
+    "primary_color": "#ffffb35c"
+  },
+  "font": {
+    "file": false,
+    "kind": "builtin",
+    "name": "",
+    "id": "rubik"
+  }
+}

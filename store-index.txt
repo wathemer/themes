@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIGYxjMyBKbuJA0EJBYdnGUa+s/DHI4Tfk1tHjXAbr3LAAiEA0RxjR5qpZTbptQPrq94GnB54g1lC3okUgr4ot7lL+NY=
+WATHEMER-STORE 1 a48cf502 MEYCIQC9kCtGzPJmY8K73raRQgoCDRSMHQwR7L0MYEFTYhf3egIhALkNlZgOr0rllMfwMJ/IVgsvqmmoKETZwYajLQJKpKdd
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 5,
- "generated": "2026-11-30T05:37:04Z",
+ "serial": 6,
+ "generated": "2026-11-30T05:38:33Z",
  "expires": "2027-05-29",
  "revokeKeys": [],
  "categories": [
@@ -17,6 +17,56 @@ WATHEMER-STORE 1 a48cf502 MEUCIGYxjMyBKbuJA0EJBYdnGUa+s/DHI4Tfk1tHjXAbr3LAAiEA0R
   }
  ],
  "themes": [
+  {
+   "id": "rooftop-nights",
+   "version": 1,
+   "name": "Rooftop Nights",
+   "author": "WaThemer",
+   "description": "Anime rooftop night with New Glass Style, warm amber accents and the Rubik font.",
+   "category": "glass",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "format": 1,
+   "minApp": 245,
+   "carries": [
+    "wallpaper",
+    "glass"
+   ],
+   "tags": [],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/rooftop-nights-v1/rooftop-nights-v1.wathemer",
+    "size": 7726445,
+    "sha256": "df110b8b5ef3d55e661131ca5cc2a9f2c7c6cec7ec0ddcd8f2f7e8d2b0774558"
+   },
+   "thumb": {
+    "path": "themes/rooftop-nights/1/thumb.webp",
+    "sha256": "98f0a9f7d7821db1d8a95ef3ada57e49afca840be77a16af2bb4208c1748e64d"
+   },
+   "shots": [
+    {
+     "path": "themes/rooftop-nights/1/shot-1.webp",
+     "sha256": "e0af79ab1e713eeaa6bc2c15cfc4c8cf57a1bca7e1d1f4d7ef00c1e24dd2519f"
+    },
+    {
+     "path": "themes/rooftop-nights/1/shot-2.webp",
+     "sha256": "14fc986cdc9db0349af12f59e9e4d58ba59b091b525cf64facfa2c26f1c7cbd7"
+    },
+    {
+     "path": "themes/rooftop-nights/1/shot-3.webp",
+     "sha256": "2eeab3faf36d66d1f138a3a636784e197e076567b215c3ab0de8c08232c839cb"
+    }
+   ],
+   "preview": {
+    "header": {
+     "path": "themes/rooftop-nights/1/theme.json",
+     "sha256": "41b7c5b5c3129c11fb80897164520977a06bed9e9433aeec4f9d588b3e455764"
+    },
+    "wallpaper": {
+     "path": "themes/rooftop-nights/1/wallpaper.webp",
+     "sha256": "60fa4c82a29757b3231d3f3f20934b015af156ba81ab9eaf291b045e57271dc2"
+    }
+   }
+  },
   {
    "id": "liquid-chrome",
    "version": 1,
