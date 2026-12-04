@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJs3tHjRuuWBmgyqq6xpHvNGuEyo4Zxb/tnAXNr26x0=
+WATHEMER-STORE 1 a48cf502 MEUCIQDffWYBvgc4PxoYBPbXr0nMQbj/ujPcvxzYTzYohjnJZwIgC74aa1MF/U70RkWTRuRl22cjrVD1AuIX64so/R+ZvGQ=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 34,
- "generated": "2026-12-04T05:46:53Z",
+ "serial": 35,
+ "generated": "2026-12-04T12:05:42Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -948,7 +948,7 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
  "packs": [
   {
    "id": "candy",
-   "version": 1,
+   "version": 2,
    "name": "Candy",
    "author": "WaThemer",
    "description": "Flat vector icons in bright candy colours: vivid when selected, calm when idle.",
@@ -960,32 +960,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": true,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-candy-v1/pk-candy-v1.wtpack",
-    "size": 703696,
-    "sha256": "182be2f198eea516ade2c224cb2d49b3ef395a7ff73cd0b1758c769801cccad8"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-candy-v2/pk-candy-v2.wtpack",
+    "size": 698868,
+    "sha256": "fcd43a30dd9ce6d69407121fce5d4c68153f6d60a1d82342f6d368e0279f7e65"
    },
    "thumb": {
-    "path": "packs/candy/1/thumb.webp",
+    "path": "packs/candy/2/thumb.webp",
     "sha256": "c1e1058d079809122d256937770ab0ef937bc23fa3ad5bde5eae4fab3707c4a5"
    },
    "shots": [
     {
-     "path": "packs/candy/1/shot-1.webp",
+     "path": "packs/candy/2/shot-1.webp",
      "sha256": "16c08491f78a0684a55fb2de1f2a6d4c52c3f8806d4f7a7376d41d3d0f99f0a0"
     },
     {
-     "path": "packs/candy/1/shot-2.webp",
+     "path": "packs/candy/2/shot-2.webp",
      "sha256": "4c6b45614ef50051c7024a8598265148baec1e976afbc8593f71cf6d00f8a4f1"
     },
     {
-     "path": "packs/candy/1/shot-3.webp",
-     "sha256": "6e5aed63688aa929ac0b2337a37157e43d5201c6c82e11b5d458ce4935a16e07"
+     "path": "packs/candy/2/shot-3.webp",
+     "sha256": "553aaf7e044b5a9b6e706a5f139cbe360b19bfcb448a6b747c0897f99cc42466"
     }
    ]
   },
   {
    "id": "clay",
-   "version": 1,
+   "version": 2,
    "name": "Soft Clay",
    "author": "WaThemer",
    "description": "Puffy pastel plasticine icons: calm when idle, vivid when selected.",
@@ -997,32 +997,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": true,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-clay-v1/pk-clay-v1.wtpack",
-    "size": 4885005,
-    "sha256": "61ec3cfd65ce74f6aa6b1cd08e32b8dfbb040006a80e856759ce7200aefedf26"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-clay-v2/pk-clay-v2.wtpack",
+    "size": 4877177,
+    "sha256": "752e0ad9e73cb9e5158ef2dd71cfdd87544307e998068af5a1b82526e8834311"
    },
    "thumb": {
-    "path": "packs/clay/1/thumb.webp",
+    "path": "packs/clay/2/thumb.webp",
     "sha256": "bbb4fdaad7ee7551cdc1b53c3941a0e337329e51f1509723f9351455d9ec5c6e"
    },
    "shots": [
     {
-     "path": "packs/clay/1/shot-1.webp",
+     "path": "packs/clay/2/shot-1.webp",
      "sha256": "07ddd88dfca8a709a95c9ac856f0d060895f3468ba72d08ccd24c8742e4c1fa7"
     },
     {
-     "path": "packs/clay/1/shot-2.webp",
+     "path": "packs/clay/2/shot-2.webp",
      "sha256": "0ade2c9cb61b234766dc87afb832aa3909679ffdb3c0408d5e9a4f833fa73892"
     },
     {
-     "path": "packs/clay/1/shot-3.webp",
-     "sha256": "c1232b00a4f0db7712c809ca3468f9f1f98468f78df46abedb57d8bc3d2d34e9"
+     "path": "packs/clay/2/shot-3.webp",
+     "sha256": "789deb5efaff914a9cf34fd37d429e15c2eb9d13b70014415782b4afd4188551"
     }
    ]
   },
   {
    "id": "cleanlight",
-   "version": 1,
+   "version": 2,
    "name": "Clean Line Light",
    "author": "WaThemer",
    "description": "The same clean line icons at a lighter weight: outline when idle and solid when selected.",
@@ -1034,32 +1034,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": false,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-cleanlight-v1/pk-cleanlight-v1.wtpack",
-    "size": 684966,
-    "sha256": "cb729a5b179bf686eaff1bac1ca381437999515614cbe587b82cf161ffe3c048"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-cleanlight-v2/pk-cleanlight-v2.wtpack",
+    "size": 686279,
+    "sha256": "1cc22efd1f260b2c954b28c47d6bbad03365081c3e3f68aa846a443fc8b8e090"
    },
    "thumb": {
-    "path": "packs/cleanlight/1/thumb.webp",
+    "path": "packs/cleanlight/2/thumb.webp",
     "sha256": "6c1225cac7940a6488b5c2033e17818bf30e244c679ebe698a0c396629531758"
    },
    "shots": [
     {
-     "path": "packs/cleanlight/1/shot-1.webp",
+     "path": "packs/cleanlight/2/shot-1.webp",
      "sha256": "ef0b59e6a090109ec7f8f3cd951d97a03c8a8d4af2a4f2fdbb1299cef7d4d132"
     },
     {
-     "path": "packs/cleanlight/1/shot-2.webp",
+     "path": "packs/cleanlight/2/shot-2.webp",
      "sha256": "c05cabb365a3884596e1a2436400da5ba549173215c906d314678e1d69513e46"
     },
     {
-     "path": "packs/cleanlight/1/shot-3.webp",
-     "sha256": "0b94fcf9ffe3cd39803f2a851e5eaa2fdb9e2710568996e1c9e3fc6be8d2b00a"
+     "path": "packs/cleanlight/2/shot-3.webp",
+     "sha256": "22fdbe2693270cd9652d8861f89efe29235f3dc3038abea7e0ab18e8a26a0632"
     }
    ]
   },
   {
    "id": "cleanline",
-   "version": 1,
+   "version": 2,
    "name": "Clean Line",
    "author": "WaThemer",
    "description": "Clean line icons: a bold even line, outline when idle and solid when selected.",
@@ -1071,32 +1071,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": false,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-cleanline-v1/pk-cleanline-v1.wtpack",
-    "size": 682011,
-    "sha256": "fe964cb6736a9d018cee24f7ea11cf2ddfe72a430cdeb95ed8e3768e03004915"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-cleanline-v2/pk-cleanline-v2.wtpack",
+    "size": 682401,
+    "sha256": "2fdebe8ecdae5fb9650e64816e70af25a75b0641f53afb60673521e79f7e99cb"
    },
    "thumb": {
-    "path": "packs/cleanline/1/thumb.webp",
+    "path": "packs/cleanline/2/thumb.webp",
     "sha256": "a620c1c6b6307a9659bacccf150523c62c9b899658dd37d65d29ad8788710365"
    },
    "shots": [
     {
-     "path": "packs/cleanline/1/shot-1.webp",
+     "path": "packs/cleanline/2/shot-1.webp",
      "sha256": "fed870754d560e0d1716ed7bfdb72f1439dd66c2c0c4fe34c8910f7b60938d95"
     },
     {
-     "path": "packs/cleanline/1/shot-2.webp",
+     "path": "packs/cleanline/2/shot-2.webp",
      "sha256": "c4a359d22c2d6269d96d1cb539e492e80f2d96e4ca33504c6284024c57a22fa2"
     },
     {
-     "path": "packs/cleanline/1/shot-3.webp",
-     "sha256": "9dce56696347c5bf7e0b82429079ea0f6a2370ac0774b97ab799041dd07d8086"
+     "path": "packs/cleanline/2/shot-3.webp",
+     "sha256": "c623c417db9724d4cb699cf2bdb37ed4691191855777c32402bb1d8029143cbd"
     }
    ]
   },
   {
    "id": "ink",
-   "version": 1,
+   "version": 2,
    "name": "Ink",
    "author": "WaThemer",
    "description": "Pen and ink doodles: a confident hand-drawn line with a little hatching for shade.",
@@ -1108,32 +1108,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": false,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-ink-v1/pk-ink-v1.wtpack",
-    "size": 851548,
-    "sha256": "547b268a4390980276797a5ef3b6be52a9c1f4b24464ca87ba4c8e9a921cc184"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-ink-v2/pk-ink-v2.wtpack",
+    "size": 852495,
+    "sha256": "509ce4049cd3d514401181560d089a90d608b1edbbf3ab2a1842fba33e4b17aa"
    },
    "thumb": {
-    "path": "packs/ink/1/thumb.webp",
+    "path": "packs/ink/2/thumb.webp",
     "sha256": "60a494c71e7d573c788649fb0020fed3e33e64dfa43f9962230ed7f551225483"
    },
    "shots": [
     {
-     "path": "packs/ink/1/shot-1.webp",
+     "path": "packs/ink/2/shot-1.webp",
      "sha256": "d980cb5041d8b9399411867cd2f7c5e14b31afbedc3dc74a1eafe7cd50d591da"
     },
     {
-     "path": "packs/ink/1/shot-2.webp",
+     "path": "packs/ink/2/shot-2.webp",
      "sha256": "32841c1faf5584d8044ad23b5e22a60cced54d5db1f6c0923a9f1530d8927356"
     },
     {
-     "path": "packs/ink/1/shot-3.webp",
-     "sha256": "1fc1e45df8db2404e06c58eac8fa738496d7c648eb2fbb6f85a23b5dfa2cfe85"
+     "path": "packs/ink/2/shot-3.webp",
+     "sha256": "6e404c631d68bdd3ea70529531ca7986fbb3bc2cc2f88bb1d7855c046e16da9a"
     }
    ]
   },
   {
    "id": "inkriso",
-   "version": 1,
+   "version": 2,
    "name": "Ink Riso",
    "author": "WaThemer",
    "description": "The Ink drawings as a riso print: flat coral and teal behind a bold black pen line.",
@@ -1145,32 +1145,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": true,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-inkriso-v1/pk-inkriso-v1.wtpack",
-    "size": 895162,
-    "sha256": "30c5540e859e37d9f674956c47a77a5a36fbc602483a003ce5b0cea0ff57744f"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-inkriso-v2/pk-inkriso-v2.wtpack",
+    "size": 889607,
+    "sha256": "2839fd37f36a9ba985dd13ba9ce95b5aa422987090c842b153a1d9cad5632b88"
    },
    "thumb": {
-    "path": "packs/inkriso/1/thumb.webp",
+    "path": "packs/inkriso/2/thumb.webp",
     "sha256": "87dcf329e39e9cbf71ade270e08925b7c69c564f1d3297ff1d89c946024e4ec5"
    },
    "shots": [
     {
-     "path": "packs/inkriso/1/shot-1.webp",
+     "path": "packs/inkriso/2/shot-1.webp",
      "sha256": "02f3aeb843dcf420fa237fcf8d3766bc9f52c93cd91dee74ac87acbc77d72501"
     },
     {
-     "path": "packs/inkriso/1/shot-2.webp",
+     "path": "packs/inkriso/2/shot-2.webp",
      "sha256": "35fc57bb200e8d2b0e375590f4e1d45e0ef14f9c7d9e8e56fff18b25c0e4e89d"
     },
     {
-     "path": "packs/inkriso/1/shot-3.webp",
-     "sha256": "01fa60278c7505b4f664d2e19e58e1974aff3240d056c64629ab28fdbfd893f9"
+     "path": "packs/inkriso/2/shot-3.webp",
+     "sha256": "ebbb17674ec992d1f9764bb2bb7723d935451d9877b3eb4b28bc9cb5a646f7e6"
     }
    ]
   },
   {
    "id": "linecolour",
-   "version": 1,
+   "version": 2,
    "name": "Clean Line Colour",
    "author": "WaThemer",
    "description": "The Clean Line drawings in colour: coloured lines with soft pastel fills.",
@@ -1182,32 +1182,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": true,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-linecolour-v1/pk-linecolour-v1.wtpack",
-    "size": 1167004,
-    "sha256": "3fa6fd3016c1f5e8aae61e155253e38130f0867496814d1b7a7190dcbe3c3807"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-linecolour-v2/pk-linecolour-v2.wtpack",
+    "size": 1203290,
+    "sha256": "92fe702fd352ea49b1aa1db16b99069c33540d0458223e1d2d629101a60ad7e2"
    },
    "thumb": {
-    "path": "packs/linecolour/1/thumb.webp",
+    "path": "packs/linecolour/2/thumb.webp",
     "sha256": "d53b4ac8eb78f9fcf1307286c81c1d8f751d17e38103ac2ca08efe8fea362cab"
    },
    "shots": [
     {
-     "path": "packs/linecolour/1/shot-1.webp",
+     "path": "packs/linecolour/2/shot-1.webp",
      "sha256": "67697447de0240dcbcd6b361cdda7c2f4df2b3183691a60ab34ce64008e6b4dc"
     },
     {
-     "path": "packs/linecolour/1/shot-2.webp",
+     "path": "packs/linecolour/2/shot-2.webp",
      "sha256": "09164a369c881983e3d8f31377e33174c89585bcdd8a09c361e9c3c396ba6825"
     },
     {
-     "path": "packs/linecolour/1/shot-3.webp",
-     "sha256": "8203a3198f2735a26c3f3adfa6a06a4a1d5217b0de2815e64ab7ab604cd0a49a"
+     "path": "packs/linecolour/2/shot-3.webp",
+     "sha256": "f33dfe95d84822d62e812cf14afe397ba876738eeea7f13dd665ba1bab2954da"
     }
    ]
   },
   {
    "id": "neon",
-   "version": 1,
+   "version": 2,
    "name": "Neon Glow",
    "author": "WaThemer",
    "description": "Glowing neon tubes for dark themes: dim when idle, lit when selected.",
@@ -1219,32 +1219,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": true,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-neon-v1/pk-neon-v1.wtpack",
-    "size": 8497232,
-    "sha256": "cd64a8b93a969296a70faeeb9fa5aefff4753c2185068eb54a1bee5250d5a400"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-neon-v2/pk-neon-v2.wtpack",
+    "size": 8495764,
+    "sha256": "a0d07e6b55f876ec8630d2de60eef5d7e255d6862ec07172ba0b67bfad1ca1a5"
    },
    "thumb": {
-    "path": "packs/neon/1/thumb.webp",
+    "path": "packs/neon/2/thumb.webp",
     "sha256": "6cc82298a58fc0ad90c0edf967945aac3508f79cee0cca7181c82c2a4f6f8e75"
    },
    "shots": [
     {
-     "path": "packs/neon/1/shot-1.webp",
+     "path": "packs/neon/2/shot-1.webp",
      "sha256": "83fc8b743552ec0bc18f9e7f3bbc1694c4397f9d2a180aaafec3aed3450c689f"
     },
     {
-     "path": "packs/neon/1/shot-2.webp",
+     "path": "packs/neon/2/shot-2.webp",
      "sha256": "b918b412f92dbee8dc3e5165a011d242bacf9715c2bf25c9b336b36366a212b0"
     },
     {
-     "path": "packs/neon/1/shot-3.webp",
-     "sha256": "920cb90a4d919934aaeec0e995a7131a2892ec90cc1c1627197ad23ba0883b31"
+     "path": "packs/neon/2/shot-3.webp",
+     "sha256": "1686fbf765336633b7507502d475f737d625f40408d315cfb4688a3572bb7861"
     }
    ]
   },
   {
    "id": "pixel",
-   "version": 1,
+   "version": 2,
    "name": "Pixel",
    "author": "WaThemer",
    "description": "Chunky 8-bit pixel icons in one colour.",
@@ -1256,32 +1256,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": false,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-pixel-v1/pk-pixel-v1.wtpack",
-    "size": 990421,
-    "sha256": "755c602b4cba85c1b8bfdf63b65a1b586492ed8a0110ef35cd895efc07e63946"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-pixel-v2/pk-pixel-v2.wtpack",
+    "size": 984508,
+    "sha256": "2e9e1c589317e7f504dc62403bea8957636ea64332641c85cf6d3aabb48b0b83"
    },
    "thumb": {
-    "path": "packs/pixel/1/thumb.webp",
+    "path": "packs/pixel/2/thumb.webp",
     "sha256": "8b442d7d7d1a29047ae9b79e9c71cba6e397892a4875ef9b3283700745866ff9"
    },
    "shots": [
     {
-     "path": "packs/pixel/1/shot-1.webp",
+     "path": "packs/pixel/2/shot-1.webp",
      "sha256": "ffa6eb22aea8f876b1e9fb144fffe62eff3116c88c3669a7924fe38a10056990"
     },
     {
-     "path": "packs/pixel/1/shot-2.webp",
+     "path": "packs/pixel/2/shot-2.webp",
      "sha256": "2413cbc23685528553e2478ad75edc1d68d1974b926cd74d677591a576d4bd96"
     },
     {
-     "path": "packs/pixel/1/shot-3.webp",
+     "path": "packs/pixel/2/shot-3.webp",
      "sha256": "c8cde532a58912b0e4a291652d4e1e945e8d59e995b28b2c35cdc1530d1bb3a6"
     }
    ]
   },
   {
    "id": "pixelcolour",
-   "version": 1,
+   "version": 2,
    "name": "Pixel Colour",
    "author": "WaThemer",
    "description": "Bright 8-bit pixel art icons in colour.",
@@ -1293,32 +1293,32 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": true,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-pixelcolour-v1/pk-pixelcolour-v1.wtpack",
-    "size": 1271027,
-    "sha256": "6f3a8b4f7166ab38f3d3865a90e92739bdc395170feb736d180dbc56df7233de"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-pixelcolour-v2/pk-pixelcolour-v2.wtpack",
+    "size": 1373203,
+    "sha256": "c1eacb3919949c7a62b81f337e3078f115601bdc25c1e698903d8a7f266e8d5a"
    },
    "thumb": {
-    "path": "packs/pixelcolour/1/thumb.webp",
+    "path": "packs/pixelcolour/2/thumb.webp",
     "sha256": "3536cd44d13943bd29b5e9ee68406050edbb3ae5d09e02c7a1a93b321963f438"
    },
    "shots": [
     {
-     "path": "packs/pixelcolour/1/shot-1.webp",
+     "path": "packs/pixelcolour/2/shot-1.webp",
      "sha256": "e1bf5a1bf37ade4aac8b513c2a4352ba4b8b8a7268c0b6613d9695c990f3c369"
     },
     {
-     "path": "packs/pixelcolour/1/shot-2.webp",
+     "path": "packs/pixelcolour/2/shot-2.webp",
      "sha256": "528d513ffd548e17bf79e9d2892e390e1114c7f94656c40bb466a702d72654c3"
     },
     {
-     "path": "packs/pixelcolour/1/shot-3.webp",
-     "sha256": "8847a5313837ca40737a5164ab2b39b031beab80c09dde222468242ce40ab390"
+     "path": "packs/pixelcolour/2/shot-3.webp",
+     "sha256": "9d6243378384a274f985da3cc8e959a0712ea5b52a37d8915ef9bab691fb34bb"
     }
    ]
   },
   {
    "id": "solid",
-   "version": 1,
+   "version": 2,
    "name": "Solid",
    "author": "WaThemer",
    "description": "Bold solid glyphs with rounded corners.",
@@ -1330,26 +1330,26 @@ WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJ
    "colour": false,
    "icons": 598,
    "file": {
-    "url": "https://github.com/wathemer/themes/releases/download/pk-solid-v1/pk-solid-v1.wtpack",
-    "size": 606927,
-    "sha256": "a6e3753c7aef1ff3562a8bac86f18438641dc115808c46feb775d498aeee30be"
+    "url": "https://github.com/wathemer/themes/releases/download/pk-solid-v2/pk-solid-v2.wtpack",
+    "size": 606647,
+    "sha256": "ff5fcabbb90d14aeff85a594bd0da82ccd552834e64ec94ca7c7d954931afc1f"
    },
    "thumb": {
-    "path": "packs/solid/1/thumb.webp",
+    "path": "packs/solid/2/thumb.webp",
     "sha256": "cf15da09a96e2db26dafb62ddb9dcef1a79afb646504f3a9d971ab48803d4e61"
    },
    "shots": [
     {
-     "path": "packs/solid/1/shot-1.webp",
+     "path": "packs/solid/2/shot-1.webp",
      "sha256": "e7b61c6a8aaef6983b519bd34092fd33bf84dd3fbc3be2fb070d29f2dcc5531f"
     },
     {
-     "path": "packs/solid/1/shot-2.webp",
+     "path": "packs/solid/2/shot-2.webp",
      "sha256": "09b00534ce3272c0ef1348c3814ff6d1238d75a4ab66d5f30408f9a4bb71eaa5"
     },
     {
-     "path": "packs/solid/1/shot-3.webp",
-     "sha256": "ef8827191dc45901055a6ec847c6efbcae78913939363d60f75c5454d0a7c934"
+     "path": "packs/solid/2/shot-3.webp",
+     "sha256": "27a9cd4bdf8464f1eb36375faec43f1f11503acfc785d52700f318b3bfb8b997"
     }
    ]
   }
