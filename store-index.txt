@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQDBqgmU9dTqGh266Jc5DFDO7+heUgNxPzpO0okTGhaPgAIgK8NpZbNu3fTIQNR9z+3l4z95Pp6oORlVd/Dqvau8hGM=
+WATHEMER-STORE 1 a48cf502 MEUCIAjdVvn4Lxw0FPapRh17xd8IyQgrDCsCQ0WltZ6EyOEsAiEAlUaEO+053OGB82Jj0DVaBBszsn8npxDN4vwQ1G1hR3c=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 27,
- "generated": "2026-12-04T05:14:52Z",
+ "serial": 28,
+ "generated": "2026-12-04T05:18:11Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -1355,6 +1355,195 @@ WATHEMER-STORE 1 a48cf502 MEUCIQDBqgmU9dTqGh266Jc5DFDO7+heUgNxPzpO0okTGhaPgAIgK8
   }
  ],
  "wallpapers": [
+  {
+   "id": "anime-bicycle",
+   "version": 1,
+   "name": "Firefly Road",
+   "author": "WaThemer",
+   "category": "anime",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-anime-bicycle-v1/wp-anime-bicycle-v1.webp",
+    "size": 415856,
+    "sha256": "529b58093aaa40372228c844ed84c6a34c8038a5b3d3b985a48a477449877549"
+   },
+   "thumb": {
+    "path": "wallpapers/anime-bicycle/1/thumb.webp",
+    "sha256": "273054c5d4c2cf8ba9f1fcd62bfce0b67899857753313b5b4b46652e77d0751d"
+   },
+   "preview": {
+    "path": "wallpapers/anime-bicycle/1/preview.webp",
+    "sha256": "eed6154ffb372830df7e00b45c20a81aff01182143cb1778d7c43c7691289ee5"
+   }
+  },
+  {
+   "id": "anime-moon-hill",
+   "version": 1,
+   "name": "Moon Hill",
+   "author": "WaThemer",
+   "category": "anime",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-anime-moon-hill-v1/wp-anime-moon-hill-v1.webp",
+    "size": 185244,
+    "sha256": "0c71c74d3f9e7f4a294fe6b6e08d5e5142fae3e2b95747272d21c32a31fcdaf9"
+   },
+   "thumb": {
+    "path": "wallpapers/anime-moon-hill/1/thumb.webp",
+    "sha256": "95621451a5bd5bbfdcdcd3ef6a07ccc9e870420f99fdb719ce2dfa208daff234"
+   },
+   "preview": {
+    "path": "wallpapers/anime-moon-hill/1/preview.webp",
+    "sha256": "e05dda6348059207c8a3d4d4284d4dcf209cdf317402724674c487185cc68fd9"
+   }
+  },
+  {
+   "id": "anime-night-train",
+   "version": 1,
+   "name": "Night Train",
+   "author": "WaThemer",
+   "category": "anime",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-anime-night-train-v1/wp-anime-night-train-v1.webp",
+    "size": 153274,
+    "sha256": "79477c926703c51829c749c55641aa7ca7cd5a609fabd281e4ef2d1632c65fe5"
+   },
+   "thumb": {
+    "path": "wallpapers/anime-night-train/1/thumb.webp",
+    "sha256": "0eeb02233d2cd684fa19addbdffa6cae1c4b9acfe838b1b2610864cae90567f1"
+   },
+   "preview": {
+    "path": "wallpapers/anime-night-train/1/preview.webp",
+    "sha256": "1317b2d9b90443344e976c28b8ab3ba4bf09fb702663d6847fe18b97190ce8be"
+   }
+  },
+  {
+   "id": "anime-rooftop-girl",
+   "version": 1,
+   "name": "Rooftop",
+   "author": "WaThemer",
+   "category": "anime",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-anime-rooftop-girl-v1/wp-anime-rooftop-girl-v1.webp",
+    "size": 367144,
+    "sha256": "1eb020483a2c96b239927642c4fd14365919ba03ffc1c85ea80a2bf28a826602"
+   },
+   "thumb": {
+    "path": "wallpapers/anime-rooftop-girl/1/thumb.webp",
+    "sha256": "a7bf29a1736bf73aea6af47ee61e68c0cd879ad34d87e092f48393f955c7b5a4"
+   },
+   "preview": {
+    "path": "wallpapers/anime-rooftop-girl/1/preview.webp",
+    "sha256": "6f8846f5c48f74173a645993bac0823110ee5afbb5d0abd20f894db8e0db45c2"
+   }
+  },
+  {
+   "id": "anime-summer-grass",
+   "version": 1,
+   "name": "Summer Grass",
+   "author": "WaThemer",
+   "category": "anime",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-anime-summer-grass-v1/wp-anime-summer-grass-v1.webp",
+    "size": 257892,
+    "sha256": "5ead52725ab5b1540b219bdebf8c3a88de65f8889fcf5112dee5ebf7bf093a35"
+   },
+   "thumb": {
+    "path": "wallpapers/anime-summer-grass/1/thumb.webp",
+    "sha256": "2f48a11e4e487a33e8e154fdeb6682da661c9390c29e67707d45d736b6806db1"
+   },
+   "preview": {
+    "path": "wallpapers/anime-summer-grass/1/preview.webp",
+    "sha256": "69c559735a07f33730b7f42ccec4ed737098e97608d6c7f8799c352047ffed69"
+   }
+  },
+  {
+   "id": "anime-swordsman",
+   "version": 1,
+   "name": "Red Sun",
+   "author": "WaThemer",
+   "category": "anime",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-anime-swordsman-v1/wp-anime-swordsman-v1.webp",
+    "size": 243274,
+    "sha256": "946e9ee90c5ad646622a25b90159b047b47f4ae3c878a93a8996591dac7905ee"
+   },
+   "thumb": {
+    "path": "wallpapers/anime-swordsman/1/thumb.webp",
+    "sha256": "0cb275941aef8bbc1a65348f0f5a8e227150f2f77262fd861099ff7a5154ef2d"
+   },
+   "preview": {
+    "path": "wallpapers/anime-swordsman/1/preview.webp",
+    "sha256": "b3b33492210fe1230fda80fdfe673292db0c474b0ce2dd34ebd53b0305d7a4a0"
+   }
+  },
+  {
+   "id": "anime-window-cat",
+   "version": 1,
+   "name": "Rainy Window",
+   "author": "WaThemer",
+   "category": "anime",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-anime-window-cat-v1/wp-anime-window-cat-v1.webp",
+    "size": 190864,
+    "sha256": "5d603bc5bdf925135b9a3bb266e53fdcf15ae3e10cfa4dacec6c8f50abac8c17"
+   },
+   "thumb": {
+    "path": "wallpapers/anime-window-cat/1/thumb.webp",
+    "sha256": "eecd5e727e23bbff93434c17682ceacce3b7562a661dbc0ad91d4ff2c500b4ff"
+   },
+   "preview": {
+    "path": "wallpapers/anime-window-cat/1/preview.webp",
+    "sha256": "0f5419960134e8c90342a222df2d3a1619aaef2e3838482567e8dee2f21dbb2a"
+   }
+  },
   {
    "id": "paper-forest",
    "version": 1,
