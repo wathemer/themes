@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIGpF9qKxjhZK78P77fDSmQtqtVRpJ5LprbNM1ITCM9vYAiEAofeZZup+8eUmDt4Ra9nwOqKoyq8xQd7trWXfi3xQfDU=
+WATHEMER-STORE 1 a48cf502 MEUCIHXjpX8c7L+7v2o3l5fFAvUuSFwOLQgWv9v/D5ujEY6LAiEAnr81SMQ1KiRsVDPc1FwMUi1CRoXelC7rr1WpyczOy0c=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 31,
- "generated": "2026-12-04T05:32:41Z",
+ "serial": 32,
+ "generated": "2026-12-04T05:35:59Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -1355,6 +1355,168 @@ WATHEMER-STORE 1 a48cf502 MEUCIGpF9qKxjhZK78P77fDSmQtqtVRpJ5LprbNM1ITCM9vYAiEAof
   }
  ],
  "wallpapers": [
+  {
+   "id": "art-deco",
+   "version": 1,
+   "name": "Art Deco",
+   "author": "WaThemer",
+   "category": "art-styles",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-art-deco-v1/wp-art-deco-v1.webp",
+    "size": 204548,
+    "sha256": "efec9524e18a539c90070327b57eb051a526f242a75de8a981a56681c521fb79"
+   },
+   "thumb": {
+    "path": "wallpapers/art-deco/1/thumb.webp",
+    "sha256": "81117a4b3277befb69922052e57fd08113e77d6438dd0b8bdddc0ab5236ea208"
+   },
+   "preview": {
+    "path": "wallpapers/art-deco/1/preview.webp",
+    "sha256": "9d3f7144c521c85cd2c9b8f9b8fa3a4952e91a8580ab61f3ff347e8c10f095d5"
+   }
+  },
+  {
+   "id": "art-ink-wash",
+   "version": 1,
+   "name": "Bamboo Moon",
+   "author": "WaThemer",
+   "category": "art-styles",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-art-ink-wash-v1/wp-art-ink-wash-v1.webp",
+    "size": 154510,
+    "sha256": "0536ea089d67b73c1193ff8a4514eea35f5a19b9e62ffa17b0747b833ea2deb4"
+   },
+   "thumb": {
+    "path": "wallpapers/art-ink-wash/1/thumb.webp",
+    "sha256": "729d624ea3a8868ce27415009c462e3288b31817a274d53772fba367a186b389"
+   },
+   "preview": {
+    "path": "wallpapers/art-ink-wash/1/preview.webp",
+    "sha256": "fb1ff34636a6d9dfbb47e798e7c1dc3e6eeb0c35a9d5b4d589c64d6284349d66"
+   }
+  },
+  {
+   "id": "art-riso",
+   "version": 1,
+   "name": "Riso Jungle",
+   "author": "WaThemer",
+   "category": "art-styles",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-art-riso-v1/wp-art-riso-v1.webp",
+    "size": 482892,
+    "sha256": "834778fd7dd8bab1d3689bdcd9d7bdb38b5abcd6e90962c643566c7ef7011eb1"
+   },
+   "thumb": {
+    "path": "wallpapers/art-riso/1/thumb.webp",
+    "sha256": "35202454ac6d6347a84febaab698a2ac0e77687627f931ff776d20bb721d53bb"
+   },
+   "preview": {
+    "path": "wallpapers/art-riso/1/preview.webp",
+    "sha256": "a74e6f96aab80121da874755839b07303132360334df6d25d7450045f138e87a"
+   }
+  },
+  {
+   "id": "art-stained-glass",
+   "version": 1,
+   "name": "Peacock",
+   "author": "WaThemer",
+   "category": "art-styles",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 10,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-art-stained-glass-v1/wp-art-stained-glass-v1.webp",
+    "size": 795702,
+    "sha256": "97b35fd00e2774dc1ecc592f8675a4f487cc46a93caf81c38fe5d1419e6ccefd"
+   },
+   "thumb": {
+    "path": "wallpapers/art-stained-glass/1/thumb.webp",
+    "sha256": "2d7f7b0fa7571c07ba051480ae6d236e964a6d975ec1043dfb9a9226213bb73f"
+   },
+   "preview": {
+    "path": "wallpapers/art-stained-glass/1/preview.webp",
+    "sha256": "cb6578a8bab3d85f89b62dcbd9eace8de8918596b7ddcc87e04f3d98e4ef2742"
+   }
+  },
+  {
+   "id": "art-travel-poster",
+   "version": 1,
+   "name": "Coast Road",
+   "author": "WaThemer",
+   "category": "art-styles",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 20,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-art-travel-poster-v1/wp-art-travel-poster-v1.webp",
+    "size": 346586,
+    "sha256": "78e3e4cb5e030b8e1e28b8fd5de7f690d1d6a9356a0e85378549718c5d38cb4e"
+   },
+   "thumb": {
+    "path": "wallpapers/art-travel-poster/1/thumb.webp",
+    "sha256": "e1691ae0ddb4d33a58f1c0f6ab953fe6e5e63def5a069e0ccf0d00f8b352d00d"
+   },
+   "preview": {
+    "path": "wallpapers/art-travel-poster/1/preview.webp",
+    "sha256": "3746610ba2a2f65c293874cd5a71a1ec5967b4d67c1ba7feab4bdeea46d7d0ea"
+   }
+  },
+  {
+   "id": "art-woodblock",
+   "version": 1,
+   "name": "Snow Village",
+   "author": "WaThemer",
+   "category": "art-styles",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-art-woodblock-v1/wp-art-woodblock-v1.webp",
+    "size": 234926,
+    "sha256": "5aee2cb35d34c3b792bf9c3e4a40a71aba2e47dc424b2ea9d2af066e24fa4709"
+   },
+   "thumb": {
+    "path": "wallpapers/art-woodblock/1/thumb.webp",
+    "sha256": "c79519646227856173f70e3ef501d39ce9ce0c293620552bf964ecfbf58dbaa1"
+   },
+   "preview": {
+    "path": "wallpapers/art-woodblock/1/preview.webp",
+    "sha256": "3e3c3551067446a8738bb33091c4204ab14d63a1f53f40432fbfa532ffd04313"
+   }
+  },
   {
    "id": "abs-duotone-ribbons",
    "version": 1,
