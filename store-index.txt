@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEYCIQCEITV+yaOwMlenEYYC9PhjQmDTT9TwUPCdlsqAI9vkcgIhALp7si/GYdNjE40WznMAiTDHvcs2Ci8/e54b1VwxNDZP
+WATHEMER-STORE 1 a48cf502 MEUCIQDBqgmU9dTqGh266Jc5DFDO7+heUgNxPzpO0okTGhaPgAIgK8NpZbNu3fTIQNR9z+3l4z95Pp6oORlVd/Dqvau8hGM=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 26,
- "generated": "2026-12-04T05:11:53Z",
+ "serial": 27,
+ "generated": "2026-12-04T05:14:52Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -1355,6 +1355,168 @@ WATHEMER-STORE 1 a48cf502 MEYCIQCEITV+yaOwMlenEYYC9PhjQmDTT9TwUPCdlsqAI9vkcgIhAL
   }
  ],
  "wallpapers": [
+  {
+   "id": "paper-forest",
+   "version": 1,
+   "name": "Paper Forest",
+   "author": "WaThemer",
+   "category": "paper",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-paper-forest-v1/wp-paper-forest-v1.webp",
+    "size": 236390,
+    "sha256": "cfc7c3cda6a637f10c09e07f127477a248fd6812d8a0c7f035c690cbfb767e8f"
+   },
+   "thumb": {
+    "path": "wallpapers/paper-forest/1/thumb.webp",
+    "sha256": "cd2e228b4459908a9c6c1b0c25137803f22959a8705ebd412eb4086abbd0dfa3"
+   },
+   "preview": {
+    "path": "wallpapers/paper-forest/1/preview.webp",
+    "sha256": "73c2a7c1c13aa61e73a630715bcf6533ae53bab0016392073907ecc5ec50d037"
+   }
+  },
+  {
+   "id": "paper-garden",
+   "version": 1,
+   "name": "Paper Garden",
+   "author": "WaThemer",
+   "category": "paper",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-paper-garden-v1/wp-paper-garden-v1.webp",
+    "size": 187828,
+    "sha256": "9c39a75c0307ad323d24fe91ceac3faa2cbe2c395526a6bd574e290c2321fee3"
+   },
+   "thumb": {
+    "path": "wallpapers/paper-garden/1/thumb.webp",
+    "sha256": "9fe34e57cd6261e517d57b692dca7aa18eca267d3a4c392471d0fcff8f14bbc1"
+   },
+   "preview": {
+    "path": "wallpapers/paper-garden/1/preview.webp",
+    "sha256": "95f368dc957b42f2e68d8fd9691286f5a1e436e7c6f24ff9ba82e50de978ebc2"
+   }
+  },
+  {
+   "id": "paper-hills",
+   "version": 1,
+   "name": "Paper Hills",
+   "author": "WaThemer",
+   "category": "paper",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-paper-hills-v1/wp-paper-hills-v1.webp",
+    "size": 103642,
+    "sha256": "ded2b4b74d9a3d6b7405d0c1b6d136107441b0d6a317e30a76fa24dd78e661a8"
+   },
+   "thumb": {
+    "path": "wallpapers/paper-hills/1/thumb.webp",
+    "sha256": "48b22d626747b8b4050b6d6cfd00ee1f5c094cf8a1aa457c1eaf844b056e3d90"
+   },
+   "preview": {
+    "path": "wallpapers/paper-hills/1/preview.webp",
+    "sha256": "a791ba1d98416ed518d416eb9de8f7a8484a5dd4e5bf0a0ca866e8fa13b501a2"
+   }
+  },
+  {
+   "id": "paper-origami",
+   "version": 1,
+   "name": "Origami",
+   "author": "WaThemer",
+   "category": "paper",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-paper-origami-v1/wp-paper-origami-v1.webp",
+    "size": 108792,
+    "sha256": "0887abd4fad286c956258d95f30459c48c4d21d4fd2a09bbf2a1f3b44fd8b377"
+   },
+   "thumb": {
+    "path": "wallpapers/paper-origami/1/thumb.webp",
+    "sha256": "90084369e6279f50f31b56b81bfde9be5e0d12058bddbf1b4fcb25a07fc201ed"
+   },
+   "preview": {
+    "path": "wallpapers/paper-origami/1/preview.webp",
+    "sha256": "6f3c8f54122ae066b098716a531d9c2e06ca702924e66bb07235e14fc46d3997"
+   }
+  },
+  {
+   "id": "paper-sea",
+   "version": 1,
+   "name": "Paper Sea",
+   "author": "WaThemer",
+   "category": "paper",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-paper-sea-v1/wp-paper-sea-v1.webp",
+    "size": 235222,
+    "sha256": "d86ca8b4cef1c2c74053e78290a11ccedc76e79da9c0f3ebb378e187db6eb96b"
+   },
+   "thumb": {
+    "path": "wallpapers/paper-sea/1/thumb.webp",
+    "sha256": "009727d992e83e94fa685e671a13525e0b2b5c081d316d2aa3c6dc0c7226fb8d"
+   },
+   "preview": {
+    "path": "wallpapers/paper-sea/1/preview.webp",
+    "sha256": "74dd3ae0547d77e0091f6c4b1f230bc1144bbd164c0d7b447a3c8ece965d1ff0"
+   }
+  },
+  {
+   "id": "paper-town",
+   "version": 1,
+   "name": "Hill Town",
+   "author": "WaThemer",
+   "category": "paper",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-paper-town-v1/wp-paper-town-v1.webp",
+    "size": 553434,
+    "sha256": "979a6823460ac1a2ed7e26c710e0a3d99499ecafba6daed9187ad92820812515"
+   },
+   "thumb": {
+    "path": "wallpapers/paper-town/1/thumb.webp",
+    "sha256": "0603b5a75231cc8b1184d7e272a356f647d80b6a1a6399e29c97c4e81bdcf9dc"
+   },
+   "preview": {
+    "path": "wallpapers/paper-town/1/preview.webp",
+    "sha256": "07226b9a0b74595036d32ef983faf322fd9793bbb247255a11e2b802f4a95780"
+   }
+  },
   {
    "id": "neon-alley",
    "version": 1,
