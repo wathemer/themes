@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQD9x+iShRKgZ4UzjCaXoBXrdFHBCMIY/EO8sR2W4RK2gwIgXLDI5yAo9kxmsED7d0pJOfOdRXZYtZnvYLjzyERpim4=
+WATHEMER-STORE 1 a48cf502 MEUCIGpF9qKxjhZK78P77fDSmQtqtVRpJ5LprbNM1ITCM9vYAiEAofeZZup+8eUmDt4Ra9nwOqKoyq8xQd7trWXfi3xQfDU=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 30,
- "generated": "2026-12-04T05:25:18Z",
+ "serial": 31,
+ "generated": "2026-12-04T05:32:41Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -1355,6 +1355,141 @@ WATHEMER-STORE 1 a48cf502 MEUCIQD9x+iShRKgZ4UzjCaXoBXrdFHBCMIY/EO8sR2W4RK2gwIgXL
   }
  ],
  "wallpapers": [
+  {
+   "id": "abs-duotone-ribbons",
+   "version": 1,
+   "name": "Ribbons",
+   "author": "WaThemer",
+   "category": "abstract",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-abs-duotone-ribbons-v1/wp-abs-duotone-ribbons-v1.webp",
+    "size": 81648,
+    "sha256": "d4f116398e6af7f3ef04f317bee1a78321c582118a67bf13d64336acc267740c"
+   },
+   "thumb": {
+    "path": "wallpapers/abs-duotone-ribbons/1/thumb.webp",
+    "sha256": "8af3a1cc53ed3363a9846066159a390ec58c5fe2ade8f55ea987b03438dd56f5"
+   },
+   "preview": {
+    "path": "wallpapers/abs-duotone-ribbons/1/preview.webp",
+    "sha256": "3e914bb2c98dc795fc347f4f6caef4d778c787f215526cbbe7edbd5d535f3ecf"
+   }
+  },
+  {
+   "id": "abs-glass-shapes",
+   "version": 1,
+   "name": "Glass Shapes",
+   "author": "WaThemer",
+   "category": "abstract",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 20,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-abs-glass-shapes-v1/wp-abs-glass-shapes-v1.webp",
+    "size": 117210,
+    "sha256": "367e5a9d357342ad6690e0eeace454a738a3cc425d06f8f3da40d5cf596f96bd"
+   },
+   "thumb": {
+    "path": "wallpapers/abs-glass-shapes/1/thumb.webp",
+    "sha256": "b54ffeed31071b288ed4d794f817dc8c3677defdc8ac8f1a15997b8bc83e3125"
+   },
+   "preview": {
+    "path": "wallpapers/abs-glass-shapes/1/preview.webp",
+    "sha256": "663ba58e4db1aad84ffd84ef31b84f2c5a7430f010e84f882b7177c8e66b43bc"
+   }
+  },
+  {
+   "id": "abs-marble",
+   "version": 1,
+   "name": "Black Marble",
+   "author": "WaThemer",
+   "category": "abstract",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-abs-marble-v1/wp-abs-marble-v1.webp",
+    "size": 387050,
+    "sha256": "318ad05906a38115ee7da5061cb0c0523b6f4dab45b0f5668047c5c7ae75af0c"
+   },
+   "thumb": {
+    "path": "wallpapers/abs-marble/1/thumb.webp",
+    "sha256": "89c498780bf36a37a25faff312d06cb288b822c221cfbb59e915e2d3ec47f639"
+   },
+   "preview": {
+    "path": "wallpapers/abs-marble/1/preview.webp",
+    "sha256": "c7cc202dae63e4e298905203a5986fbc0bce18e335f171df5398f1afa5a8adad"
+   }
+  },
+  {
+   "id": "abs-mesh",
+   "version": 1,
+   "name": "Ember",
+   "author": "WaThemer",
+   "category": "abstract",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-abs-mesh-v1/wp-abs-mesh-v1.webp",
+    "size": 28736,
+    "sha256": "5951f4bb1c999857f4797bed3f5660bb3d5a5b13cf5c86a880dd268faf01a565"
+   },
+   "thumb": {
+    "path": "wallpapers/abs-mesh/1/thumb.webp",
+    "sha256": "698e6d93394f7dede4e18f5d59f33b3e13d63f83029a0041cde6878b4d020203"
+   },
+   "preview": {
+    "path": "wallpapers/abs-mesh/1/preview.webp",
+    "sha256": "aa2b05c252df1ec3284daf682a27b3e2ba705cb2ddca9dc225b123dc982880be"
+   }
+  },
+  {
+   "id": "abs-topo",
+   "version": 1,
+   "name": "Contours",
+   "author": "WaThemer",
+   "category": "abstract",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 20,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-abs-topo-v1/wp-abs-topo-v1.webp",
+    "size": 354978,
+    "sha256": "6b1c5d766f840ff916987f73df87377caf404bc93c7a46f86c9a0750c878483c"
+   },
+   "thumb": {
+    "path": "wallpapers/abs-topo/1/thumb.webp",
+    "sha256": "cf39ca8b97442188b03c1126c7e33fded24d21cbe3bac3386f4d9f40c3944a7a"
+   },
+   "preview": {
+    "path": "wallpapers/abs-topo/1/preview.webp",
+    "sha256": "a2f1d61232609ae3457cb5328b1a0a72318dd767e786a3809fa6c75140b153ec"
+   }
+  },
   {
    "id": "cel-astronaut",
    "version": 1,
