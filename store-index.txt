@@ -1,10 +1,10 @@
-WATHEMER-STORE 1 a48cf502 MEYCIQCWo9lVNAG8Ru3/yuAjmVboYamy/k8EJpIUjV6gMa633AIhAPsyz3xJgPFpJ6LMBlD5xuzqGVt6zc7fJHEkmlONjtuq
+WATHEMER-STORE 1 a48cf502 MEUCIHEotm/IYRehPXNZD+dcf6v6PtjZ9ZKcZ2GAVWQf64QcAiEAsQlqmjvhQti49yjr24ai6to43CN4dCwAbr0437KdUEs=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 21,
- "generated": "2026-11-30T06:11:38Z",
- "expires": "2027-05-29",
+ "serial": 22,
+ "generated": "2026-12-04T04:55:45Z",
+ "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
   {
@@ -14,6 +14,58 @@ WATHEMER-STORE 1 a48cf502 MEYCIQCWo9lVNAG8Ru3/yuAjmVboYamy/k8EJpIUjV6gMa633AIhAP
   {
    "id": "glass",
    "name": "Liquid Glass"
+  },
+  {
+   "id": "newglass",
+   "name": "New Glass Style"
+  }
+ ],
+ "packCategories": [
+  {
+   "id": "basic",
+   "name": "Basic"
+  },
+  {
+   "id": "colour",
+   "name": "Colour"
+  }
+ ],
+ "wallpaperCategories": [
+  {
+   "id": "neon",
+   "name": "Neon"
+  },
+  {
+   "id": "paper",
+   "name": "Paper"
+  },
+  {
+   "id": "anime",
+   "name": "Anime"
+  },
+  {
+   "id": "landscape",
+   "name": "Landscapes"
+  },
+  {
+   "id": "celshaded",
+   "name": "Cel-shaded"
+  },
+  {
+   "id": "abstract",
+   "name": "Abstract"
+  },
+  {
+   "id": "art-styles",
+   "name": "Art styles"
+  },
+  {
+   "id": "worlds",
+   "name": "Worlds"
+  },
+  {
+   "id": "macro-minimal",
+   "name": "Macro & minimal"
   }
  ],
  "themes": [
