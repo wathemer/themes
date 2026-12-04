@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIAjdVvn4Lxw0FPapRh17xd8IyQgrDCsCQ0WltZ6EyOEsAiEAlUaEO+053OGB82Jj0DVaBBszsn8npxDN4vwQ1G1hR3c=
+WATHEMER-STORE 1 a48cf502 MEUCIElj4mC6RgVmrQbFRvI95tYVkh5Ti/qkugUzqkQ8dTK+AiEAs1UFnm1gsZl7T/k//zIDmTF1AseUj6JfDM/UIDkmacw=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 28,
- "generated": "2026-12-04T05:18:11Z",
+ "serial": 29,
+ "generated": "2026-12-04T05:21:47Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -1355,6 +1355,168 @@ WATHEMER-STORE 1 a48cf502 MEUCIAjdVvn4Lxw0FPapRh17xd8IyQgrDCsCQ0WltZ6EyOEsAiEAlU
   }
  ],
  "wallpapers": [
+  {
+   "id": "land-dunes",
+   "version": 1,
+   "name": "Desert Night",
+   "author": "WaThemer",
+   "category": "landscape",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-land-dunes-v1/wp-land-dunes-v1.webp",
+    "size": 327476,
+    "sha256": "a830dea09d866f0d2255a39d22bf96b58be4dc75785f9278294aac110330bdfb"
+   },
+   "thumb": {
+    "path": "wallpapers/land-dunes/1/thumb.webp",
+    "sha256": "efe9dcfacff2e76e7d89f57d354f59393083048d5ad568002d50e621a0ed8649"
+   },
+   "preview": {
+    "path": "wallpapers/land-dunes/1/preview.webp",
+    "sha256": "14fbac9f67b062a8625da1eb65456aa4d97df9985137f30aa41e2495e1d2231e"
+   }
+  },
+  {
+   "id": "land-lake",
+   "version": 1,
+   "name": "Mountain Lake",
+   "author": "WaThemer",
+   "category": "landscape",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 10,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-land-lake-v1/wp-land-lake-v1.webp",
+    "size": 273184,
+    "sha256": "66db5a3bb1bc892c7c3d3bb2134cb01481b50e1cc2959d5192aba10963539ca0"
+   },
+   "thumb": {
+    "path": "wallpapers/land-lake/1/thumb.webp",
+    "sha256": "e98640c529f8cd453a9386320381be93a3cdde2eac0c216d814926a84f170e87"
+   },
+   "preview": {
+    "path": "wallpapers/land-lake/1/preview.webp",
+    "sha256": "ad6e09bc31e836424438b6d402c9c5f9e950c32ba062218db41f62b9b31c1af5"
+   }
+  },
+  {
+   "id": "land-lighthouse",
+   "version": 1,
+   "name": "Lighthouse",
+   "author": "WaThemer",
+   "category": "landscape",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-land-lighthouse-v1/wp-land-lighthouse-v1.webp",
+    "size": 192510,
+    "sha256": "e91ace695c42f8fc8e81cb3611053f60ab4ce0c56fd012a5ac429ea6be37c22d"
+   },
+   "thumb": {
+    "path": "wallpapers/land-lighthouse/1/thumb.webp",
+    "sha256": "bd1ac9b2335235edf90d8df83e72f64fc27e6bfebba67ab35e3766cb24b64a13"
+   },
+   "preview": {
+    "path": "wallpapers/land-lighthouse/1/preview.webp",
+    "sha256": "2ad86505e0e83fa6668ea9e76091647cbe549adbef9efbc0d61861d54344a879"
+   }
+  },
+  {
+   "id": "land-pines",
+   "version": 1,
+   "name": "Misty Pines",
+   "author": "WaThemer",
+   "category": "landscape",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-land-pines-v1/wp-land-pines-v1.webp",
+    "size": 262122,
+    "sha256": "a8d96315a1582dce72e3b093f14ec55843aa77d98ae06785cd98db39ab14855e"
+   },
+   "thumb": {
+    "path": "wallpapers/land-pines/1/thumb.webp",
+    "sha256": "9d1d7c0e37ddeb2020186d9a0661f261e928c65ad0d35afce1b6d7eab5f6418b"
+   },
+   "preview": {
+    "path": "wallpapers/land-pines/1/preview.webp",
+    "sha256": "090704690f95a3318195135379d1ce0ddcd65ff37b78e64a138a69c07a9c70d3"
+   }
+  },
+  {
+   "id": "land-terraces",
+   "version": 1,
+   "name": "Terraces",
+   "author": "WaThemer",
+   "category": "landscape",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-land-terraces-v1/wp-land-terraces-v1.webp",
+    "size": 394668,
+    "sha256": "c392fdcfc6156d0cafcf4b20ecfea1e11017aeb09be0b79da5013fe95c61d342"
+   },
+   "thumb": {
+    "path": "wallpapers/land-terraces/1/thumb.webp",
+    "sha256": "b2a3c3b426d3822292fa29a4595e078b9d43a52ac3f82b46440e6c9515180b97"
+   },
+   "preview": {
+    "path": "wallpapers/land-terraces/1/preview.webp",
+    "sha256": "e8cc96767307420fb6e89887cf7181635f74cdf3f61410117e4454235bdcfa31"
+   }
+  },
+  {
+   "id": "land-village",
+   "version": 1,
+   "name": "Aurora Village",
+   "author": "WaThemer",
+   "category": "landscape",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-land-village-v1/wp-land-village-v1.webp",
+    "size": 291754,
+    "sha256": "e9595c406fac4f4a0ed938d7f6ea9fbcd622806a41f3e9816b7e7bdd3531effc"
+   },
+   "thumb": {
+    "path": "wallpapers/land-village/1/thumb.webp",
+    "sha256": "912464479ac6bda4221553d54d97ad20c1d63b0c4f475821657d3a3b09ab8fc6"
+   },
+   "preview": {
+    "path": "wallpapers/land-village/1/preview.webp",
+    "sha256": "b43c431081c902b3be787a005b9e05fe94c2d71d04d81bccc7c38c952fde387e"
+   }
+  },
   {
    "id": "anime-bicycle",
    "version": 1,
