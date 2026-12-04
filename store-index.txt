@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQC9IYkjYAV+6QZNYN8GG97yckJpAAg2+inDKNLj4tF5+QIgCJOGZUyC2csd5tEEx+Am0tMJpt01PCssp6cDj7PB2gw=
+WATHEMER-STORE 1 a48cf502 MEUCIBre6euFyM6kNHURc5jW+bLMowXX2erMBQLybJUj1FycAiEAqJs3tHjRuuWBmgyqq6xpHvNGuEyo4Zxb/tnAXNr26x0=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 33,
- "generated": "2026-12-04T05:42:02Z",
+ "serial": 34,
+ "generated": "2026-12-04T05:46:53Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -1355,6 +1355,168 @@ WATHEMER-STORE 1 a48cf502 MEUCIQC9IYkjYAV+6QZNYN8GG97yckJpAAg2+inDKNLj4tF5+QIgCJ
   }
  ],
  "wallpapers": [
+  {
+   "id": "macro-bubble",
+   "version": 1,
+   "name": "Bubble",
+   "author": "WaThemer",
+   "category": "macro-minimal",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-macro-bubble-v1/wp-macro-bubble-v1.webp",
+    "size": 187982,
+    "sha256": "5a9c7f6e57599ccf6c43c69a9fcc06d1b0c56c93e076cf7c6006efc62032bf6c"
+   },
+   "thumb": {
+    "path": "wallpapers/macro-bubble/1/thumb.webp",
+    "sha256": "56110ae8b6102a9dfc39d8065d034df3e0e8938b1a4ce69c6179cb89d7c90a16"
+   },
+   "preview": {
+    "path": "wallpapers/macro-bubble/1/preview.webp",
+    "sha256": "c722577f51ce24d79c953107b65b089f37af7985e22b816877e2a754ea3f37d2"
+   }
+  },
+  {
+   "id": "macro-frost",
+   "version": 1,
+   "name": "Frost",
+   "author": "WaThemer",
+   "category": "macro-minimal",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 10,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-macro-frost-v1/wp-macro-frost-v1.webp",
+    "size": 564978,
+    "sha256": "37366d88b03dd25901e6bd1e35c8c853504467bf68da4335cb28de76df9447de"
+   },
+   "thumb": {
+    "path": "wallpapers/macro-frost/1/thumb.webp",
+    "sha256": "e097ee38ba82f93ddf31c929a36ee096541bb124a8a37a286cd39827dcc40931"
+   },
+   "preview": {
+    "path": "wallpapers/macro-frost/1/preview.webp",
+    "sha256": "bd43b781d53751d9439516af564efd38c2e76e8df506116e6d0e1e100217329a"
+   }
+  },
+  {
+   "id": "macro-leaf",
+   "version": 1,
+   "name": "Leaf",
+   "author": "WaThemer",
+   "category": "macro-minimal",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-macro-leaf-v1/wp-macro-leaf-v1.webp",
+    "size": 407648,
+    "sha256": "5d45948ffa65a94fc6da1b7c3f8e43bb97f2e82f9fb53423d0ff664e4882ea88"
+   },
+   "thumb": {
+    "path": "wallpapers/macro-leaf/1/thumb.webp",
+    "sha256": "fdf504fb42c96acbaf6934b55dead91dc814527f591a01d0354fc5aea4d8f564"
+   },
+   "preview": {
+    "path": "wallpapers/macro-leaf/1/preview.webp",
+    "sha256": "d9e8e7fa801900d4d3a8a0d6eb895c1c7841ef85e3cbe7ab5c216dc1ba48ddce"
+   }
+  },
+  {
+   "id": "minimal-concrete",
+   "version": 1,
+   "name": "Stairwell",
+   "author": "WaThemer",
+   "category": "macro-minimal",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-minimal-concrete-v1/wp-minimal-concrete-v1.webp",
+    "size": 88958,
+    "sha256": "5fc684d9ab6b12b729908e757b4ca9939e504d3c3e4d8e1a94656272a7dbb13a"
+   },
+   "thumb": {
+    "path": "wallpapers/minimal-concrete/1/thumb.webp",
+    "sha256": "8fca5551cf850ff140ac52ba66c6ebcac9c6a4594be109b4e944cc06f0c5c8a8"
+   },
+   "preview": {
+    "path": "wallpapers/minimal-concrete/1/preview.webp",
+    "sha256": "55a552d589aaab5012d2378e31258bae2806d0b4e8bf77bb3931542215df535c"
+   }
+  },
+  {
+   "id": "minimal-dunes",
+   "version": 1,
+   "name": "Dune",
+   "author": "WaThemer",
+   "category": "macro-minimal",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-minimal-dunes-v1/wp-minimal-dunes-v1.webp",
+    "size": 46040,
+    "sha256": "60039ba8e78fc3e7eef6ac4958fdeeb2d94c3b32b7ab42aad4e4c4b8d1b71f63"
+   },
+   "thumb": {
+    "path": "wallpapers/minimal-dunes/1/thumb.webp",
+    "sha256": "63e76236bb62f8d66e5430e3a574b673dc13f121fd7bef35ec9d217ac8ff2753"
+   },
+   "preview": {
+    "path": "wallpapers/minimal-dunes/1/preview.webp",
+    "sha256": "281f1bb471d77e1e5f4f898795366ff56fc874d545214f7d35d1cb571ce8bae2"
+   }
+  },
+  {
+   "id": "minimal-moon",
+   "version": 1,
+   "name": "Crescent",
+   "author": "WaThemer",
+   "category": "macro-minimal",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-minimal-moon-v1/wp-minimal-moon-v1.webp",
+    "size": 79090,
+    "sha256": "c3cdc686118abf6a5bea83af33f121dfc67c02eea5cb65445c401ab1e55d9d4f"
+   },
+   "thumb": {
+    "path": "wallpapers/minimal-moon/1/thumb.webp",
+    "sha256": "e0b90b94eef1fdd49bce23a5c704e34cbfbda3713e9bee81971e08d12b695e51"
+   },
+   "preview": {
+    "path": "wallpapers/minimal-moon/1/preview.webp",
+    "sha256": "8f06fff51cd29b5136974e65b44cc4eb76de3b0646ac44957a83a85ca95ecfbf"
+   }
+  },
   {
    "id": "world-desert-arch",
    "version": 1,
