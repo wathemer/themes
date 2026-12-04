@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIElj4mC6RgVmrQbFRvI95tYVkh5Ti/qkugUzqkQ8dTK+AiEAs1UFnm1gsZl7T/k//zIDmTF1AseUj6JfDM/UIDkmacw=
+WATHEMER-STORE 1 a48cf502 MEUCIQD9x+iShRKgZ4UzjCaXoBXrdFHBCMIY/EO8sR2W4RK2gwIgXLDI5yAo9kxmsED7d0pJOfOdRXZYtZnvYLjzyERpim4=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 29,
- "generated": "2026-12-04T05:21:47Z",
+ "serial": 30,
+ "generated": "2026-12-04T05:25:18Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -1355,6 +1355,222 @@ WATHEMER-STORE 1 a48cf502 MEUCIElj4mC6RgVmrQbFRvI95tYVkh5Ti/qkugUzqkQ8dTK+AiEAs1
   }
  ],
  "wallpapers": [
+  {
+   "id": "cel-astronaut",
+   "version": 1,
+   "name": "Astronaut",
+   "author": "WaThemer",
+   "category": "celshaded",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-cel-astronaut-v1/wp-cel-astronaut-v1.webp",
+    "size": 136100,
+    "sha256": "4e878b947b36abb656cd95c4d4ef1efc320e046dc98628a3063379a826ad44ca"
+   },
+   "thumb": {
+    "path": "wallpapers/cel-astronaut/1/thumb.webp",
+    "sha256": "e4a2847b06597a628a8714983e4da5d929bf5703606496f2d3cfcbf44e891402"
+   },
+   "preview": {
+    "path": "wallpapers/cel-astronaut/1/preview.webp",
+    "sha256": "5c2b0d795abc2946eafbf8df323b3ec21e9358e8eb5a6764ab50a4d11d78ec19"
+   }
+  },
+  {
+   "id": "cel-forest-stairs",
+   "version": 1,
+   "name": "Lantern Stairs",
+   "author": "WaThemer",
+   "category": "celshaded",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 10,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-cel-forest-stairs-v1/wp-cel-forest-stairs-v1.webp",
+    "size": 577434,
+    "sha256": "748945d1cd5ac515fa04835b20a75de35ece20d1431c8df561b046e4165603a3"
+   },
+   "thumb": {
+    "path": "wallpapers/cel-forest-stairs/1/thumb.webp",
+    "sha256": "a701a0b0527f96dc6addcf4b154bf279f89a27007a8783286f012b354621ba26"
+   },
+   "preview": {
+    "path": "wallpapers/cel-forest-stairs/1/preview.webp",
+    "sha256": "3e47b0fca270caa9483f583aa7cba2a955d720d8f7af2726008bdef2eff0a544"
+   }
+  },
+  {
+   "id": "cel-fox",
+   "version": 1,
+   "name": "Sleeping Fox",
+   "author": "WaThemer",
+   "category": "celshaded",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-cel-fox-v1/wp-cel-fox-v1.webp",
+    "size": 176026,
+    "sha256": "3c2b7dc736fd017042176c1e1b42d35515a0cc13a77ce4813faf616162743943"
+   },
+   "thumb": {
+    "path": "wallpapers/cel-fox/1/thumb.webp",
+    "sha256": "7101dadae07e21f2566109a5bee335602f03b1b4ba462bd5db2ec1fd73104e18"
+   },
+   "preview": {
+    "path": "wallpapers/cel-fox/1/preview.webp",
+    "sha256": "d2e8a025eab8093cefea09d1ca38a2409f53da715acb0177c63a96e7281442bc"
+   }
+  },
+  {
+   "id": "cel-harbour",
+   "version": 1,
+   "name": "Harbour",
+   "author": "WaThemer",
+   "category": "celshaded",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-cel-harbour-v1/wp-cel-harbour-v1.webp",
+    "size": 233464,
+    "sha256": "ec5ca4841b2c013e37fec2e419a013721df663a559e4987c8ff1fbc1184c079c"
+   },
+   "thumb": {
+    "path": "wallpapers/cel-harbour/1/thumb.webp",
+    "sha256": "3f9511b02509a0d1695b77e6bb38cd6999034c6cff03969c8dde4e3f862725ab"
+   },
+   "preview": {
+    "path": "wallpapers/cel-harbour/1/preview.webp",
+    "sha256": "fbdef1f5cea3bb70b3b389b65a128511df6c1b60257de1211ba1a57a536ecc43"
+   }
+  },
+  {
+   "id": "cel-mountain-road",
+   "version": 1,
+   "name": "Mountain Road",
+   "author": "WaThemer",
+   "category": "celshaded",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-cel-mountain-road-v1/wp-cel-mountain-road-v1.webp",
+    "size": 272096,
+    "sha256": "690416c28aaf89c8faecd0a69675ce7c02bb4cedd1dce5cbf2140592046fdecf"
+   },
+   "thumb": {
+    "path": "wallpapers/cel-mountain-road/1/thumb.webp",
+    "sha256": "8b3cbc3ac5cfd8c78fad2fc98282ac040d2915db6b4ae6a1e85499bb4e93c88a"
+   },
+   "preview": {
+    "path": "wallpapers/cel-mountain-road/1/preview.webp",
+    "sha256": "29f76f147c4da48c3feb2b25527f18e08333d2364624adb247337051900832f9"
+   }
+  },
+  {
+   "id": "cel-rider",
+   "version": 1,
+   "name": "Night Rider",
+   "author": "WaThemer",
+   "category": "celshaded",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-cel-rider-v1/wp-cel-rider-v1.webp",
+    "size": 164014,
+    "sha256": "daaa13170182b780b91dfd1218375396f8aa5dd17792f8be2f8309e89945d830"
+   },
+   "thumb": {
+    "path": "wallpapers/cel-rider/1/thumb.webp",
+    "sha256": "bcf5656c168a8c7e4311a6824ac5b446db9cde92bbacb91820f15621b52ce2bd"
+   },
+   "preview": {
+    "path": "wallpapers/cel-rider/1/preview.webp",
+    "sha256": "06f5ab1ccb62bbfe3d64f40350dbb8ba3c7ab5ef028944e54d2b4fa06cfbbc82"
+   }
+  },
+  {
+   "id": "cel-rooftops",
+   "version": 1,
+   "name": "Rooftops",
+   "author": "WaThemer",
+   "category": "celshaded",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-cel-rooftops-v1/wp-cel-rooftops-v1.webp",
+    "size": 183834,
+    "sha256": "e7d31f1b7bf6477f3a4e8b2da75879efc10cc1ced2bc5c2a1f61686aa55d1b0f"
+   },
+   "thumb": {
+    "path": "wallpapers/cel-rooftops/1/thumb.webp",
+    "sha256": "a93534504f4c2d9c18cab7c43356d63e0404a964f2db7f2b032ca3aeb44dd368"
+   },
+   "preview": {
+    "path": "wallpapers/cel-rooftops/1/preview.webp",
+    "sha256": "52c7e5a1ecafce97a2493527b0a960bf4d68e7e50b992310676c6cf61cb06ca4"
+   }
+  },
+  {
+   "id": "cel-waves",
+   "version": 1,
+   "name": "Breakers",
+   "author": "WaThemer",
+   "category": "celshaded",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-cel-waves-v1/wp-cel-waves-v1.webp",
+    "size": 331930,
+    "sha256": "ab2d34c618754bc0258fa4ce66e58b14ffb7ea02f09515e2aa7ef68b01a768dd"
+   },
+   "thumb": {
+    "path": "wallpapers/cel-waves/1/thumb.webp",
+    "sha256": "c6a0b4fda9d572503b947e24b31f3fedad8498107416c17b3903cd3ea33ffc5d"
+   },
+   "preview": {
+    "path": "wallpapers/cel-waves/1/preview.webp",
+    "sha256": "b14866132931fa15d248bc584995f031697a1a1982aa7105eb6c54b5ca850e99"
+   }
+  },
   {
    "id": "land-dunes",
    "version": 1,
