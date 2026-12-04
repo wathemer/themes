@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIHXjpX8c7L+7v2o3l5fFAvUuSFwOLQgWv9v/D5ujEY6LAiEAnr81SMQ1KiRsVDPc1FwMUi1CRoXelC7rr1WpyczOy0c=
+WATHEMER-STORE 1 a48cf502 MEUCIQC9IYkjYAV+6QZNYN8GG97yckJpAAg2+inDKNLj4tF5+QIgCJOGZUyC2csd5tEEx+Am0tMJpt01PCssp6cDj7PB2gw=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 32,
- "generated": "2026-12-04T05:35:59Z",
+ "serial": 33,
+ "generated": "2026-12-04T05:42:02Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -1355,6 +1355,168 @@ WATHEMER-STORE 1 a48cf502 MEUCIHXjpX8c7L+7v2o3l5fFAvUuSFwOLQgWv9v/D5ujEY6LAiEAnr
   }
  ],
  "wallpapers": [
+  {
+   "id": "world-desert-arch",
+   "version": 1,
+   "name": "Star Arch",
+   "author": "WaThemer",
+   "category": "worlds",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 25,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-world-desert-arch-v1/wp-world-desert-arch-v1.webp",
+    "size": 640358,
+    "sha256": "bbd275b212f71dcc262c1dbc988e7935169934575577a8dcbf3af91bab7bc654"
+   },
+   "thumb": {
+    "path": "wallpapers/world-desert-arch/1/thumb.webp",
+    "sha256": "9d6a66f86264b356e03e8c86aacceafe7195a57207f5ac2614fa0511bf862ce8"
+   },
+   "preview": {
+    "path": "wallpapers/world-desert-arch/1/preview.webp",
+    "sha256": "582f3df6f89f5eebf0c62791f5b1d38d0d6ae54267811284731b867e9157e29f"
+   }
+  },
+  {
+   "id": "world-gas-giant",
+   "version": 1,
+   "name": "Gas Giant",
+   "author": "WaThemer",
+   "category": "worlds",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-world-gas-giant-v1/wp-world-gas-giant-v1.webp",
+    "size": 150390,
+    "sha256": "d125bbd2c024787ddc6592f666001678599c76fff9accdc4127304da5f87db43"
+   },
+   "thumb": {
+    "path": "wallpapers/world-gas-giant/1/thumb.webp",
+    "sha256": "61c209e2535e4e4ebb78364b1ae8bb81bfd695474cbcbc19be3acf90afd9e4b6"
+   },
+   "preview": {
+    "path": "wallpapers/world-gas-giant/1/preview.webp",
+    "sha256": "3f84df56051a3282a97adde975c1152fe52396dfe73757e5880357db695c475c"
+   }
+  },
+  {
+   "id": "world-iso-island",
+   "version": 1,
+   "name": "Floating Island",
+   "author": "WaThemer",
+   "category": "worlds",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-world-iso-island-v1/wp-world-iso-island-v1.webp",
+    "size": 126326,
+    "sha256": "d449f791510071754725649087ef1e1f5370a6cc35e880f8dfebfd35ac7eade9"
+   },
+   "thumb": {
+    "path": "wallpapers/world-iso-island/1/thumb.webp",
+    "sha256": "5cffcdd24678b58f23d97a0ec67f78c69d38f6b83908329e32606583663c1fba"
+   },
+   "preview": {
+    "path": "wallpapers/world-iso-island/1/preview.webp",
+    "sha256": "26db39e19a34e4565d6e6981d82e360d3b2cc3e7a010b65db7459e6e19dc84cf"
+   }
+  },
+  {
+   "id": "world-lowpoly-valley",
+   "version": 1,
+   "name": "Low Poly Valley",
+   "author": "WaThemer",
+   "category": "worlds",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-world-lowpoly-valley-v1/wp-world-lowpoly-valley-v1.webp",
+    "size": 60964,
+    "sha256": "b1410ece5c8cdebeefc17d608a24c9c791e747e0484e40a6cccf495765059849"
+   },
+   "thumb": {
+    "path": "wallpapers/world-lowpoly-valley/1/thumb.webp",
+    "sha256": "2527afe901f3be275634fb7d927375d802f056cb25f5aaa8f471087be9bfe05f"
+   },
+   "preview": {
+    "path": "wallpapers/world-lowpoly-valley/1/preview.webp",
+    "sha256": "31ab9a86b751de53a3736e2785104af15b14f759aaa78ac8e68b872f4636b3a9"
+   }
+  },
+  {
+   "id": "world-pixel-city",
+   "version": 1,
+   "name": "Pixel City",
+   "author": "WaThemer",
+   "category": "worlds",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 0,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-world-pixel-city-v1/wp-world-pixel-city-v1.webp",
+    "size": 162642,
+    "sha256": "0d36fa3e70c186861d10f587b163cf12ae2f8cea1fe7f6e86bc96bda4b6c77de"
+   },
+   "thumb": {
+    "path": "wallpapers/world-pixel-city/1/thumb.webp",
+    "sha256": "8c9744d9a9cf95478b6790851f92bf5da4c8ddf0948b3c06c0e6febd9bbefc78"
+   },
+   "preview": {
+    "path": "wallpapers/world-pixel-city/1/preview.webp",
+    "sha256": "73dd3bc26c5e3845cad997efc041b07ea89a7164d602d729c4c141554c869e2e"
+   }
+  },
+  {
+   "id": "world-reef",
+   "version": 1,
+   "name": "Reef",
+   "author": "WaThemer",
+   "category": "worlds",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 316,
+   "type": "static",
+   "dim": 25,
+   "width": 1440,
+   "height": 3200,
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/wp-world-reef-v1/wp-world-reef-v1.webp",
+    "size": 437508,
+    "sha256": "2dc1d436fad3ffa6c3df27a7ec17bd5349987c977e141d5b1bea32ac4f95b320"
+   },
+   "thumb": {
+    "path": "wallpapers/world-reef/1/thumb.webp",
+    "sha256": "730e7822d86c141939fac217f7de022326a62c8a8926ffe2a41fc0207cb6f438"
+   },
+   "preview": {
+    "path": "wallpapers/world-reef/1/preview.webp",
+    "sha256": "6991a6ce3c28c2285ee0254da59fb99cc69dedb960c1188bf89a393344982ec6"
+   }
+  },
   {
    "id": "art-deco",
    "version": 1,
