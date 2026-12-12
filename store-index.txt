@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIDQLGBeez0tQBYzmz89YD6qvL/ltViDnmYueeLo3CBxYAiEAwzkVyxqKPOrogdY+31xjC2FyHB7AmW7zEJddJlN/XdU=
+WATHEMER-STORE 1 a48cf502 MEUCIQDYQ2b2d47IGdrzqHnEDNVRjoxV6rPm96R+cV+9Bf8i8gIgNGiViIrWGL/WZ9M6VhRYMgOjYqmyXxKXN4bFle2EKK4=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 36,
- "generated": "2026-12-12T02:08:38Z",
+ "serial": 37,
+ "generated": "2026-12-12T02:12:00Z",
  "expires": "2027-06-10",
  "revokeKeys": [],
  "categories": [
@@ -2872,6 +2872,216 @@ WATHEMER-STORE 1 a48cf502 MEUCIDQLGBeez0tQBYzmz89YD6qvL/ltViDnmYueeLo3CBxYAiEAwz
     "path": "wallpapers/neon-tubes/1/preview.webp",
     "sha256": "6e6c06c31925ac1c3cfbc8951f485f45699b2b6ce13f7496358a819e7f2a8f20"
    }
+  }
+ ],
+ "emojis": [
+  {
+   "id": "blobmoji",
+   "version": 1,
+   "name": "Blobmoji",
+   "author": "Google and Blobmoji contributors",
+   "description": "The round blobs of older Android, carried on by the Blobmoji project. Every emoji up to Emoji 15.0; WhatsApp's own pictures stand in for most newer ones.",
+   "category": "sets",
+   "added": "2026-12-12",
+   "updated": "2026-12-12",
+   "minApp": 325,
+   "tags": [
+    "round"
+   ],
+   "emojiVersion": "15.0",
+   "licence": "Apache-2.0",
+   "pictures": 3684,
+   "sizes": [
+    64,
+    160
+   ],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/em-blobmoji-v1/em-blobmoji-v1.wtemoji",
+    "size": 14925706,
+    "sha256": "f3f279e0308d7282d7676b96ad2a262222a2e190cf652612496d1ae622bf2183"
+   },
+   "thumb": {
+    "path": "emoji/blobmoji/1/thumb.webp",
+    "sha256": "766a6d73ab1270eb599c59316969b7c7f04cb06cf356f940ae5d13a51156f1f5"
+   },
+   "shots": [
+    {
+     "path": "emoji/blobmoji/1/shot-1.webp",
+     "sha256": "66795299db9d4678a74be1fb4e3dc3ea6af58a47019d3ed0dba56f4712114eb6"
+    },
+    {
+     "path": "emoji/blobmoji/1/shot-2.webp",
+     "sha256": "d7e44278362995051ded4871884b29acc024caf6f7c08d67b7dc617ff92eafa2"
+    },
+    {
+     "path": "emoji/blobmoji/1/shot-3.webp",
+     "sha256": "6d56bebea806baae80931e970466eadddb32541fe458c7ccbfb563d0901dea03"
+    },
+    {
+     "path": "emoji/blobmoji/1/shot-4.webp",
+     "sha256": "8bfdc007291c3cbdd0bdcadb522e0eb12aabd03b25a52819a0404b5e4489fddc"
+    },
+    {
+     "path": "emoji/blobmoji/1/shot-5.webp",
+     "sha256": "34dd7f98b40871423ea8a124f98a77c95489b57e1e40acb36d95f710895191c0"
+    }
+   ]
+  },
+  {
+   "id": "noto-emoji",
+   "version": 1,
+   "name": "Noto Emoji",
+   "author": "Google",
+   "description": "Google's Noto Color Emoji, as on Pixel phones. Every emoji up to Emoji 18.0.",
+   "category": "sets",
+   "added": "2026-12-12",
+   "updated": "2026-12-12",
+   "minApp": 325,
+   "tags": [
+    "shaded"
+   ],
+   "emojiVersion": "18.0",
+   "licence": "OFL-1.1",
+   "pictures": 3972,
+   "sizes": [
+    64,
+    160
+   ],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/em-noto-emoji-v1/em-noto-emoji-v1.wtemoji",
+    "size": 24576647,
+    "sha256": "74a20517e1b560ecb7bc2e926df463eec751a9ab85fb40fdea786d1b444ea19e"
+   },
+   "thumb": {
+    "path": "emoji/noto-emoji/1/thumb.webp",
+    "sha256": "d4623fb95ed5da9d4d9a084a56238cef8dfb8d47e66b9ce5c158193423a36703"
+   },
+   "shots": [
+    {
+     "path": "emoji/noto-emoji/1/shot-1.webp",
+     "sha256": "cfd870efc1cea53350088489218e7f248f92353b8bc864addffef29ff0834394"
+    },
+    {
+     "path": "emoji/noto-emoji/1/shot-2.webp",
+     "sha256": "5d6719f86bd6b09daf7260b23718003369db1f17f9ba8ec838ac379ce2162596"
+    },
+    {
+     "path": "emoji/noto-emoji/1/shot-3.webp",
+     "sha256": "01f38c6196ccac3c78401023b44979b2e5e39574e959da476fc9b0783f26c575"
+    },
+    {
+     "path": "emoji/noto-emoji/1/shot-4.webp",
+     "sha256": "90a07c96a684a824c037b78bee5faafd929984fdf83e6e063ea5e509fcf305ae"
+    },
+    {
+     "path": "emoji/noto-emoji/1/shot-5.webp",
+     "sha256": "62a56857c26aed62beebf0b2f56ad1a61cb27c91ef23536545fca0b364ce22fd"
+    }
+   ]
+  },
+  {
+   "id": "openmoji",
+   "version": 1,
+   "name": "OpenMoji",
+   "author": "OpenMoji",
+   "description": "Open-source emoji with a black outline, from the OpenMoji project. Every emoji up to Emoji 17.0.",
+   "category": "sets",
+   "added": "2026-12-12",
+   "updated": "2026-12-12",
+   "minApp": 325,
+   "tags": [
+    "outline"
+   ],
+   "emojiVersion": "17.0",
+   "licence": "CC-BY-SA-4.0",
+   "pictures": 3953,
+   "sizes": [
+    64,
+    160
+   ],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/em-openmoji-v1/em-openmoji-v1.wtemoji",
+    "size": 14086984,
+    "sha256": "79643117da78906cb55567649ba7c3c311aca3ce1e5613fc68852b27db92e09c"
+   },
+   "thumb": {
+    "path": "emoji/openmoji/1/thumb.webp",
+    "sha256": "6940344541743379fa66c47f02badde928358cd31d8a99b2bf5f730ea1480f92"
+   },
+   "shots": [
+    {
+     "path": "emoji/openmoji/1/shot-1.webp",
+     "sha256": "fe64de86bc34e30858e75ae6dd86af35ad1e99631e15715f77d02a8eda75e038"
+    },
+    {
+     "path": "emoji/openmoji/1/shot-2.webp",
+     "sha256": "912e80a6a8040891690e7f90425602c840ac8ed7ab32407947728512259135f0"
+    },
+    {
+     "path": "emoji/openmoji/1/shot-3.webp",
+     "sha256": "d61d69fec4d46d12b7b2639c314cf2041bb5871b93ff3a3c3c62f323a2d403c9"
+    },
+    {
+     "path": "emoji/openmoji/1/shot-4.webp",
+     "sha256": "068f6b88f2e3964498e5b56b9949d18c0c6a6565fefcbbe3696f7365bdd68222"
+    },
+    {
+     "path": "emoji/openmoji/1/shot-5.webp",
+     "sha256": "4c7feeb84b4e7a6eb741a8596ed286b051640af096062052ed13212de3faa88b"
+    }
+   ]
+  },
+  {
+   "id": "twemoji",
+   "version": 1,
+   "name": "Twemoji",
+   "author": "Twitter, jdecked and contributors",
+   "description": "Flat, bold emoji from the Twemoji project, first drawn by Twitter and kept up to date by jdecked. Every emoji up to Emoji 17.0.",
+   "category": "sets",
+   "added": "2026-12-12",
+   "updated": "2026-12-12",
+   "minApp": 325,
+   "tags": [
+    "flat"
+   ],
+   "emojiVersion": "17.0",
+   "licence": "CC-BY-4.0",
+   "pictures": 3953,
+   "sizes": [
+    64,
+    160
+   ],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/em-twemoji-v1/em-twemoji-v1.wtemoji",
+    "size": 14521858,
+    "sha256": "7a41c6ae2e6b921a98f068e9fac6cfea72654a92ec28759f2ed68d21d9cdba66"
+   },
+   "thumb": {
+    "path": "emoji/twemoji/1/thumb.webp",
+    "sha256": "bddc886876f590859fb35ee8b8ff7460d8fa80d73c20d986897e43df615d6e72"
+   },
+   "shots": [
+    {
+     "path": "emoji/twemoji/1/shot-1.webp",
+     "sha256": "c5c1abb74fa1f471bb3420307aa632978cefdd8b0230dba7f393ab070ba455a4"
+    },
+    {
+     "path": "emoji/twemoji/1/shot-2.webp",
+     "sha256": "102dbc0e4830f296abf5da5c435dd980369f82ef5853ff99c4cf6731faf87630"
+    },
+    {
+     "path": "emoji/twemoji/1/shot-3.webp",
+     "sha256": "0156aa1bb4cd6a77eeb6f9d811ebb040e18519f59faa0393cdfd452d6173a768"
+    },
+    {
+     "path": "emoji/twemoji/1/shot-4.webp",
+     "sha256": "f006eb69e3cf3047c7f2a5258fe2c99f6d390d3f5d0a37dd955827f08c8dd8a9"
+    },
+    {
+     "path": "emoji/twemoji/1/shot-5.webp",
+     "sha256": "508ff01bd977ab766de4979d1b7b19b1bd8093db2e428f78cb647c7523ad9f40"
+    }
+   ]
   }
  ]
 }
