@@ -1,10 +1,10 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQDffWYBvgc4PxoYBPbXr0nMQbj/ujPcvxzYTzYohjnJZwIgC74aa1MF/U70RkWTRuRl22cjrVD1AuIX64so/R+ZvGQ=
+WATHEMER-STORE 1 a48cf502 MEUCIDQLGBeez0tQBYzmz89YD6qvL/ltViDnmYueeLo3CBxYAiEAwzkVyxqKPOrogdY+31xjC2FyHB7AmW7zEJddJlN/XdU=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 35,
- "generated": "2026-12-04T12:05:42Z",
- "expires": "2027-06-02",
+ "serial": 36,
+ "generated": "2026-12-12T02:08:38Z",
+ "expires": "2027-06-10",
  "revokeKeys": [],
  "categories": [
   {
@@ -66,6 +66,12 @@ WATHEMER-STORE 1 a48cf502 MEUCIQDffWYBvgc4PxoYBPbXr0nMQbj/ujPcvxzYTzYohjnJZwIgC7
   {
    "id": "macro-minimal",
    "name": "Macro & minimal"
+  }
+ ],
+ "emojiCategories": [
+  {
+   "id": "sets",
+   "name": "Emoji sets"
   }
  ],
  "themes": [
