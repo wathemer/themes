@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQDYQ2b2d47IGdrzqHnEDNVRjoxV6rPm96R+cV+9Bf8i8gIgNGiViIrWGL/WZ9M6VhRYMgOjYqmyXxKXN4bFle2EKK4=
+WATHEMER-STORE 1 a48cf502 MEUCIQDKA4wMMkqjmJKHZlM4SMlxOt3/RsKaHxxrPwEiksOsZQIgOvdQEqSleXzTpFZCLjI7UuN2YriHc/0vxq4LT7dslHk=
 {
  "schema": 1,
  "store": "wathemer/themes",
- "serial": 37,
- "generated": "2026-12-12T02:12:00Z",
+ "serial": 38,
+ "generated": "2026-12-12T02:27:52Z",
  "expires": "2027-06-10",
  "revokeKeys": [],
  "categories": [
@@ -2875,6 +2875,110 @@ WATHEMER-STORE 1 a48cf502 MEUCIQDYQ2b2d47IGdrzqHnEDNVRjoxV6rPm96R+cV+9Bf8i8gIgNG
   }
  ],
  "emojis": [
+  {
+   "id": "clay",
+   "version": 1,
+   "name": "Clay",
+   "author": "WaThemer",
+   "description": "An original set in the look of handmade modelling clay: matte sculpted clay, tiny fingerprints and chunky rounded shapes, made for WaThemer. Every emoji WhatsApp shows, every skin tone and every flag, with two two-tone forms left to WhatsApp.",
+   "category": "sets",
+   "added": "2026-12-12",
+   "updated": "2026-12-12",
+   "minApp": 325,
+   "tags": [
+    "clay"
+   ],
+   "emojiVersion": "17.0",
+   "licence": "CC-BY-4.0",
+   "pictures": 3834,
+   "sizes": [
+    64,
+    160
+   ],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/em-clay-v1/em-clay-v1.wtemoji",
+    "size": 39325678,
+    "sha256": "90a22aaf2315b7f709559b5b13aa9c4b04df63aa38db50d86db27b8efc124e15"
+   },
+   "thumb": {
+    "path": "emoji/clay/1/thumb.webp",
+    "sha256": "4259bdcf2cd3ef6b0edeef89239850c460c1513daada68e6cb184ab798cef562"
+   },
+   "shots": [
+    {
+     "path": "emoji/clay/1/shot-1.webp",
+     "sha256": "ffad00c0d3f96d304bac24ebcb90259b3c293ef51c550ae5c1166b1144a7cfe8"
+    },
+    {
+     "path": "emoji/clay/1/shot-2.webp",
+     "sha256": "6729028a52b2ec61da8f4ac86eba8bb7e4a474cdcba9167c76f7a856416b327a"
+    },
+    {
+     "path": "emoji/clay/1/shot-3.webp",
+     "sha256": "ad44e79c2cc4a513f8c27a4b7675e61c5b2f6b73f50b365bb1a440b94b7776c9"
+    },
+    {
+     "path": "emoji/clay/1/shot-4.webp",
+     "sha256": "703328cd7a5b04d5e14e0c024513807d2d3f8bbaaacc91df6bb496b944545dc7"
+    },
+    {
+     "path": "emoji/clay/1/shot-5.webp",
+     "sha256": "a17a531d39eb9b7976e436c4a58e49eb40e3639e635856b826aba7d6248c69fd"
+    }
+   ]
+  },
+  {
+   "id": "plush",
+   "version": 1,
+   "name": "Plush",
+   "author": "WaThemer",
+   "description": "An original set in the look of plush toys: soft stuffed felt, stitched seams and embroidered faces, made for WaThemer. Every emoji WhatsApp shows, every skin tone and every flag, with two two-tone couples left to WhatsApp.",
+   "category": "sets",
+   "added": "2026-12-12",
+   "updated": "2026-12-12",
+   "minApp": 325,
+   "tags": [
+    "plush"
+   ],
+   "emojiVersion": "17.0",
+   "licence": "CC-BY-4.0",
+   "pictures": 3834,
+   "sizes": [
+    64,
+    160
+   ],
+   "file": {
+    "url": "https://github.com/wathemer/themes/releases/download/em-plush-v1/em-plush-v1.wtemoji",
+    "size": 48618270,
+    "sha256": "43eeb806247dd27b9c8dac89156ea02afca3747a9882a6df54b3d8300e7a84b3"
+   },
+   "thumb": {
+    "path": "emoji/plush/1/thumb.webp",
+    "sha256": "977c34c88adaa571cf1c47a2c6e39e5c24242dcfc7607f22263cff6adbb2aff5"
+   },
+   "shots": [
+    {
+     "path": "emoji/plush/1/shot-1.webp",
+     "sha256": "863d7173ccf60ab6a35759876cb42055df02d1d7aee4ae23a1d4ac141369d90a"
+    },
+    {
+     "path": "emoji/plush/1/shot-2.webp",
+     "sha256": "b231ea27597372ac2cb9040e382ab8efcd27642ed08e82e1c4f978cecf9e734d"
+    },
+    {
+     "path": "emoji/plush/1/shot-3.webp",
+     "sha256": "2a49a3d4e72f84e9dffd8d129efb0832f19c761998410ba794e69d546d0a44cb"
+    },
+    {
+     "path": "emoji/plush/1/shot-4.webp",
+     "sha256": "d8a5f1bd4f09a6f584944008621d6a2b51e41687d4dc5ac12b1c66503667d097"
+    },
+    {
+     "path": "emoji/plush/1/shot-5.webp",
+     "sha256": "63c69820a4e0864141954b8f621128a9ba159275f1621338552c7afcae76d6f9"
+    }
+   ]
+  },
   {
    "id": "blobmoji",
    "version": 1,
